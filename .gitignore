@@ -1,0 +1,36 @@
+# Python virtual environment (machine-specific, recreate with setup.sh)
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IntelliJ / PyCharm
+.idea/
+*.iml
+out/
+
+# macOS
+.DS_Store
+
+# Test / tooling output
+.pytest_cache/
+.mypy_cache/
+*.log
+
+# Data and backups (kept locally, not part of the repository)
+data/
+_backup*/
+
+# LaTeX build output (if built inside Thesis/)
+Thesis/*.aux
+Thesis/*.bbl
+Thesis/*.blg
+Thesis/*.fdb_latexmk
+Thesis/*.fls
+Thesis/*.log
+Thesis/*.out
+Thesis/*.toc
+Thesis/*.synctex.gz

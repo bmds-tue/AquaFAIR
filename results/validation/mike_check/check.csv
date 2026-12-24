@@ -1,0 +1,241 @@
+Sample,Field,Tool result,What the tool read,Your verdict,Your note,Field minimum,Failure class,Accession
+5,Species,pass,organism = Salmo salar,,,"A taxon name (binomial) or an NCBI taxonomy ID. Gate: if it fails, the layer is not interpretable.",,SAMEA112369616
+5,Sampling location,pass,geo_loc_name = Norway,,,"Any location value: country, region, place or coordinates (granularity not yet scored).",,SAMEA112369616
+5,Farm / site identity,pass,host storage container = LetSea Tank: Tiger,,,"Any identifier or name of the farm or site, alone or with its unit ('LetSea Tank: Tiger'). Farmed and experimental fish only.",,SAMEA112369616
+5,Stocking date (current unit / phase),fail,,,,"ISO 8601 date with at least the month (YYYY-MM), earlier than the sampling date. Farmed and experimental fish only.",missing-from-standard,SAMEA112369616
+5,Mortality (rate and window),fail,,,,"A value as % (or a count with stock size), a time window as ISO 8601 duration or date range, and a reference level (unit, cohort, site ...).",missing-from-standard,SAMEA112369616
+5,Parasite load (conditional),fail,,,,"Parasite taxon, a number, a metric (mean per fish, prevalence %) and a date or period. Only where a monitored parasite exists (not wild, not closed / RAS).",missing-from-record,SAMEA112369616
+5,Origin (wild / farmed / experimental),fail,,,,"Wild, farmed or experimental, as a word or a recognisable description ('Domesticated diploid', 'aquaculture facilities').",missing-from-record,SAMEA112369616
+5,Production system,fail,,,,"One of: sea cage, closed containment, RAS, flow-through, pond, tank, hatchery. Farmed and experimental fish only.",missing-from-record,SAMEA112369616
+5,Batch / cohort,fail,,,,"Any batch, cohort or year-class identifier. Farmed and experimental fish only.",missing-from-standard,SAMEA112369616
+5,Hatchery / juvenile origin,fail,,,,"Any hatchery, juvenile origin or provider of the fish. Farmed fish (or unknown origin) only.",missing-from-record,SAMEA112369616
+5,Strain / genetic line,fail,,,,"A named strain, breeding line or population. Not the species name, not an origin word ('wild', 'farmed'; counted for origin) and not 'wild type' (a genotype).",missing-from-record,SAMEA112369616
+5,"Stock genetic type (ploidy, sex composition)",fail,,,,"A ploidy or sex-composition term for the stock: diploid, triploid, double haploid, isogenic, all-female, mixed-sex. Farmed and experimental fish only.",missing-from-record,SAMEA112369616
+5,Age / fertilisation or hatching date,fail,,,,"A fertilisation or hatching date (ISO 8601), or an age as a number; a time unit (hours, days, months, years, degree-days) is noted, not yet required. A life stage ('juvenile') or a year class does not count.",missing-from-record,SAMEA112369616
+5,Body weight / length,pass,host_tot_mass = 630.60,,,"A recorded number for weight or length. The unit is noted, not yet required.",,SAMEA112369616
+5,Stocking density / biomass,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA112369616
+5,Diet / feed type,pass,host_diet = Fermented algae meal (added in in oil coating),,,Any description of the feed or diet. Farmed and experimental fish only.,,SAMEA112369616
+5,Feeding regime / fasting,fail,,,,Any feeding schedule or fasting information. Farmed and experimental fish only.,missing-from-record,SAMEA112369616
+5,Water temperature,pass,host storage container temperature = 12.76,,,"Any recorded temperature, as a number or a class ('warm', '10C').",,SAMEA112369616
+5,Salinity,fail,,,,"A recorded number. The unit is noted, not yet required.",missing-from-record,SAMEA112369616
+5,Dissolved oxygen,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA112369616
+5,Water phase (fresh / brackish / sea water),fail,,,,"Fresh, brackish or sea water, as a word (also inside the life stage) or as a salinity number (Venice System: < 0.5 fresh, 0.5-30 brackish, >= 30 sea).",missing-from-record,SAMEA112369616
+5,Health status,pass,host disease status = Wounded:-,,,Any health or disease state of the sampled animal.,,SAMEA112369616
+5,Treatments (yes / no),fail,,,,Yes / no on whether a treatment was applied; a description also counts (implies yes). Farmed and experimental fish only.,missing-from-record,SAMEA112369616
+5,Sampling date,pass,collection_date = 2019-08-12,,,"ISO 8601 date: YYYY, YYYY-MM or YYYY-MM-DD, or a range.",,SAMEA112369616
+11,Species,pass,organism = Salmo salar,,,"A taxon name (binomial) or an NCBI taxonomy ID. Gate: if it fails, the layer is not interpretable.",,SAMEA122193652
+11,Sampling location,pass,geo_loc_name = Canada,,,"Any location value: country, region, place or coordinates (granularity not yet scored).",,SAMEA122193652
+11,Farm / site identity,fail,,,,"Any identifier or name of the farm or site, alone or with its unit ('LetSea Tank: Tiger'). Farmed and experimental fish only.",missing-from-record,SAMEA122193652
+11,Stocking date (current unit / phase),fail,,,,"ISO 8601 date with at least the month (YYYY-MM), earlier than the sampling date. Farmed and experimental fish only.",missing-from-standard,SAMEA122193652
+11,Mortality (rate and window),fail,,,,"A value as % (or a count with stock size), a time window as ISO 8601 duration or date range, and a reference level (unit, cohort, site ...).",missing-from-standard,SAMEA122193652
+11,Parasite load (conditional),fail,,,,"Parasite taxon, a number, a metric (mean per fish, prevalence %) and a date or period. Only where a monitored parasite exists (not wild, not closed / RAS).",missing-from-record,SAMEA122193652
+11,Origin (wild / farmed / experimental),fail,,,,"Wild, farmed or experimental, as a word or a recognisable description ('Domesticated diploid', 'aquaculture facilities').",missing-from-record,SAMEA122193652
+11,Production system,fail,,,,"One of: sea cage, closed containment, RAS, flow-through, pond, tank, hatchery. Farmed and experimental fish only.",missing-from-record,SAMEA122193652
+11,Batch / cohort,fail,,,,"Any batch, cohort or year-class identifier. Farmed and experimental fish only.",missing-from-standard,SAMEA122193652
+11,Hatchery / juvenile origin,fail,,,,"Any hatchery, juvenile origin or provider of the fish. Farmed fish (or unknown origin) only.",missing-from-record,SAMEA122193652
+11,Strain / genetic line,fail,,,,"A named strain, breeding line or population. Not the species name, not an origin word ('wild', 'farmed'; counted for origin) and not 'wild type' (a genotype).",missing-from-record,SAMEA122193652
+11,"Stock genetic type (ploidy, sex composition)",fail,,,,"A ploidy or sex-composition term for the stock: diploid, triploid, double haploid, isogenic, all-female, mixed-sex. Farmed and experimental fish only.",missing-from-record,SAMEA122193652
+11,Age / fertilisation or hatching date,fail,,,,"A fertilisation or hatching date (ISO 8601), or an age as a number; a time unit (hours, days, months, years, degree-days) is noted, not yet required. A life stage ('juvenile') or a year class does not count.",missing-from-record,SAMEA122193652
+11,Body weight / length,fail,,,,"A recorded number for weight or length. The unit is noted, not yet required.",missing-from-record,SAMEA122193652
+11,Stocking density / biomass,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA122193652
+11,Diet / feed type,fail,,,,Any description of the feed or diet. Farmed and experimental fish only.,missing-from-record,SAMEA122193652
+11,Feeding regime / fasting,fail,,,,Any feeding schedule or fasting information. Farmed and experimental fish only.,missing-from-record,SAMEA122193652
+11,Water temperature,fail,,,,"Any recorded temperature, as a number or a class ('warm', '10C').",missing-from-record,SAMEA122193652
+11,Salinity,fail,,,,"A recorded number. The unit is noted, not yet required.",missing-from-record,SAMEA122193652
+11,Dissolved oxygen,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA122193652
+11,Water phase (fresh / brackish / sea water),fail,,,,"Fresh, brackish or sea water, as a word (also inside the life stage) or as a salinity number (Venice System: < 0.5 fresh, 0.5-30 brackish, >= 30 sea).",missing-from-record,SAMEA122193652
+11,Health status,fail,,,,Any health or disease state of the sampled animal.,missing-from-record,SAMEA122193652
+11,Treatments (yes / no),fail,,,,Yes / no on whether a treatment was applied; a description also counts (implies yes). Farmed and experimental fish only.,missing-from-record,SAMEA122193652
+11,Sampling date,pass,collection_date = 2019,,,"ISO 8601 date: YYYY, YYYY-MM or YYYY-MM-DD, or a range.",,SAMEA122193652
+14,Species,pass,organism = Salmo salar,,,"A taxon name (binomial) or an NCBI taxonomy ID. Gate: if it fails, the layer is not interpretable.",,SAMEA4118737
+14,Sampling location,fail,,,,"Any location value: country, region, place or coordinates (granularity not yet scored).",missing-from-record,SAMEA4118737
+14,Farm / site identity,fail,,,,"Any identifier or name of the farm or site, alone or with its unit ('LetSea Tank: Tiger'). Farmed and experimental fish only.",missing-from-record,SAMEA4118737
+14,Stocking date (current unit / phase),fail,,,,"ISO 8601 date with at least the month (YYYY-MM), earlier than the sampling date. Farmed and experimental fish only.",missing-from-standard,SAMEA4118737
+14,Mortality (rate and window),fail,,,,"A value as % (or a count with stock size), a time window as ISO 8601 duration or date range, and a reference level (unit, cohort, site ...).",missing-from-standard,SAMEA4118737
+14,Parasite load (conditional),fail,,,,"Parasite taxon, a number, a metric (mean per fish, prevalence %) and a date or period. Only where a monitored parasite exists (not wild, not closed / RAS).",missing-from-record,SAMEA4118737
+14,Origin (wild / farmed / experimental),fail,,,,"Wild, farmed or experimental, as a word or a recognisable description ('Domesticated diploid', 'aquaculture facilities').",missing-from-record,SAMEA4118737
+14,Production system,fail,,,,"One of: sea cage, closed containment, RAS, flow-through, pond, tank, hatchery. Farmed and experimental fish only.",missing-from-record,SAMEA4118737
+14,Batch / cohort,fail,,,,"Any batch, cohort or year-class identifier. Farmed and experimental fish only.",missing-from-standard,SAMEA4118737
+14,Hatchery / juvenile origin,fail,,,,"Any hatchery, juvenile origin or provider of the fish. Farmed fish (or unknown origin) only.",missing-from-record,SAMEA4118737
+14,Strain / genetic line,fail,,,,"A named strain, breeding line or population. Not the species name, not an origin word ('wild', 'farmed'; counted for origin) and not 'wild type' (a genotype).",missing-from-record,SAMEA4118737
+14,"Stock genetic type (ploidy, sex composition)",fail,,,,"A ploidy or sex-composition term for the stock: diploid, triploid, double haploid, isogenic, all-female, mixed-sex. Farmed and experimental fish only.",missing-from-record,SAMEA4118737
+14,Age / fertilisation or hatching date,fail,,,,"A fertilisation or hatching date (ISO 8601), or an age as a number; a time unit (hours, days, months, years, degree-days) is noted, not yet required. A life stage ('juvenile') or a year class does not count.",missing-from-record,SAMEA4118737
+14,Body weight / length,fail,,,,"A recorded number for weight or length. The unit is noted, not yet required.",missing-from-record,SAMEA4118737
+14,Stocking density / biomass,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA4118737
+14,Diet / feed type,fail,,,,Any description of the feed or diet. Farmed and experimental fish only.,missing-from-record,SAMEA4118737
+14,Feeding regime / fasting,fail,,,,Any feeding schedule or fasting information. Farmed and experimental fish only.,missing-from-record,SAMEA4118737
+14,Water temperature,fail,,,,"Any recorded temperature, as a number or a class ('warm', '10C').",missing-from-record,SAMEA4118737
+14,Salinity,fail,,,,"A recorded number. The unit is noted, not yet required.",missing-from-record,SAMEA4118737
+14,Dissolved oxygen,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA4118737
+14,Water phase (fresh / brackish / sea water),fail,,,,"Fresh, brackish or sea water, as a word (also inside the life stage) or as a salinity number (Venice System: < 0.5 fresh, 0.5-30 brackish, >= 30 sea).",missing-from-record,SAMEA4118737
+14,Health status,fail,,,,Any health or disease state of the sampled animal.,missing-from-record,SAMEA4118737
+14,Treatments (yes / no),fail,,,,Yes / no on whether a treatment was applied; a description also counts (implies yes). Farmed and experimental fish only.,missing-from-record,SAMEA4118737
+14,Sampling date,fail,,,,"ISO 8601 date: YYYY, YYYY-MM or YYYY-MM-DD, or a range.",missing-from-record,SAMEA4118737
+29,Species,pass,organism = Salmo salar,,,"A taxon name (binomial) or an NCBI taxonomy ID. Gate: if it fails, the layer is not interpretable.",,SAMEA13570173
+29,Sampling location,fail,,,,"Any location value: country, region, place or coordinates (granularity not yet scored).",missing-from-record,SAMEA13570173
+29,Farm / site identity,fail,,,,"Any identifier or name of the farm or site, alone or with its unit ('LetSea Tank: Tiger'). Farmed and experimental fish only.",missing-from-record,SAMEA13570173
+29,Stocking date (current unit / phase),fail,,,,"ISO 8601 date with at least the month (YYYY-MM), earlier than the sampling date. Farmed and experimental fish only.",missing-from-standard,SAMEA13570173
+29,Mortality (rate and window),fail,,,,"A value as % (or a count with stock size), a time window as ISO 8601 duration or date range, and a reference level (unit, cohort, site ...).",missing-from-standard,SAMEA13570173
+29,Parasite load (conditional),fail,,,,"Parasite taxon, a number, a metric (mean per fish, prevalence %) and a date or period. Only where a monitored parasite exists (not wild, not closed / RAS).",missing-from-record,SAMEA13570173
+29,Origin (wild / farmed / experimental),fail,,,,"Wild, farmed or experimental, as a word or a recognisable description ('Domesticated diploid', 'aquaculture facilities').",missing-from-record,SAMEA13570173
+29,Production system,fail,,,,"One of: sea cage, closed containment, RAS, flow-through, pond, tank, hatchery. Farmed and experimental fish only.",missing-from-record,SAMEA13570173
+29,Batch / cohort,fail,,,,"Any batch, cohort or year-class identifier. Farmed and experimental fish only.",missing-from-standard,SAMEA13570173
+29,Hatchery / juvenile origin,fail,,,,"Any hatchery, juvenile origin or provider of the fish. Farmed fish (or unknown origin) only.",missing-from-record,SAMEA13570173
+29,Strain / genetic line,fail,,,,"A named strain, breeding line or population. Not the species name, not an origin word ('wild', 'farmed'; counted for origin) and not 'wild type' (a genotype).",missing-from-record,SAMEA13570173
+29,"Stock genetic type (ploidy, sex composition)",fail,,,,"A ploidy or sex-composition term for the stock: diploid, triploid, double haploid, isogenic, all-female, mixed-sex. Farmed and experimental fish only.",missing-from-record,SAMEA13570173
+29,Age / fertilisation or hatching date,fail,,,,"A fertilisation or hatching date (ISO 8601), or an age as a number; a time unit (hours, days, months, years, degree-days) is noted, not yet required. A life stage ('juvenile') or a year class does not count.",missing-from-record,SAMEA13570173
+29,Body weight / length,fail,,,,"A recorded number for weight or length. The unit is noted, not yet required.",missing-from-record,SAMEA13570173
+29,Stocking density / biomass,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA13570173
+29,Diet / feed type,fail,,,,Any description of the feed or diet. Farmed and experimental fish only.,missing-from-record,SAMEA13570173
+29,Feeding regime / fasting,fail,,,,Any feeding schedule or fasting information. Farmed and experimental fish only.,missing-from-record,SAMEA13570173
+29,Water temperature,fail,,,,"Any recorded temperature, as a number or a class ('warm', '10C').",missing-from-record,SAMEA13570173
+29,Salinity,fail,,,,"A recorded number. The unit is noted, not yet required.",missing-from-record,SAMEA13570173
+29,Dissolved oxygen,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA13570173
+29,Water phase (fresh / brackish / sea water),fail,,,,"Fresh, brackish or sea water, as a word (also inside the life stage) or as a salinity number (Venice System: < 0.5 fresh, 0.5-30 brackish, >= 30 sea).",missing-from-record,SAMEA13570173
+29,Health status,fail,,,,Any health or disease state of the sampled animal.,missing-from-record,SAMEA13570173
+29,Treatments (yes / no),fail,,,,Yes / no on whether a treatment was applied; a description also counts (implies yes). Farmed and experimental fish only.,missing-from-record,SAMEA13570173
+29,Sampling date,fail,,,,"ISO 8601 date: YYYY, YYYY-MM or YYYY-MM-DD, or a range.",missing-from-record,SAMEA13570173
+31,Species,pass,organism = Salmo salar,,,"A taxon name (binomial) or an NCBI taxonomy ID. Gate: if it fails, the layer is not interpretable.",,SAMN13631173
+31,Sampling location,fail,,,,"Any location value: country, region, place or coordinates (granularity not yet scored).",missing-from-record,SAMN13631173
+31,Farm / site identity,fail,,,,"Any identifier or name of the farm or site, alone or with its unit ('LetSea Tank: Tiger'). Farmed and experimental fish only.",missing-from-record,SAMN13631173
+31,Stocking date (current unit / phase),fail,,,,"ISO 8601 date with at least the month (YYYY-MM), earlier than the sampling date. Farmed and experimental fish only.",missing-from-standard,SAMN13631173
+31,Mortality (rate and window),fail,,,,"A value as % (or a count with stock size), a time window as ISO 8601 duration or date range, and a reference level (unit, cohort, site ...).",missing-from-standard,SAMN13631173
+31,Parasite load (conditional),fail,,,,"Parasite taxon, a number, a metric (mean per fish, prevalence %) and a date or period. Only where a monitored parasite exists (not wild, not closed / RAS).",missing-from-record,SAMN13631173
+31,Origin (wild / farmed / experimental),fail,,,,"Wild, farmed or experimental, as a word or a recognisable description ('Domesticated diploid', 'aquaculture facilities').",missing-from-record,SAMN13631173
+31,Production system,fail,,,,"One of: sea cage, closed containment, RAS, flow-through, pond, tank, hatchery. Farmed and experimental fish only.",missing-from-record,SAMN13631173
+31,Batch / cohort,fail,,,,"Any batch, cohort or year-class identifier. Farmed and experimental fish only.",missing-from-standard,SAMN13631173
+31,Hatchery / juvenile origin,fail,,,,"Any hatchery, juvenile origin or provider of the fish. Farmed fish (or unknown origin) only.",missing-from-record,SAMN13631173
+31,Strain / genetic line,fail,,,,"A named strain, breeding line or population. Not the species name, not an origin word ('wild', 'farmed'; counted for origin) and not 'wild type' (a genotype).",missing-from-record,SAMN13631173
+31,"Stock genetic type (ploidy, sex composition)",fail,,,,"A ploidy or sex-composition term for the stock: diploid, triploid, double haploid, isogenic, all-female, mixed-sex. Farmed and experimental fish only.",missing-from-record,SAMN13631173
+31,Age / fertilisation or hatching date,fail,,,,"A fertilisation or hatching date (ISO 8601), or an age as a number; a time unit (hours, days, months, years, degree-days) is noted, not yet required. A life stage ('juvenile') or a year class does not count.",missing-from-record,SAMN13631173
+31,Body weight / length,fail,,,,"A recorded number for weight or length. The unit is noted, not yet required.",missing-from-record,SAMN13631173
+31,Stocking density / biomass,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMN13631173
+31,Diet / feed type,fail,,,,Any description of the feed or diet. Farmed and experimental fish only.,missing-from-record,SAMN13631173
+31,Feeding regime / fasting,fail,,,,Any feeding schedule or fasting information. Farmed and experimental fish only.,missing-from-record,SAMN13631173
+31,Water temperature,fail,,,,"Any recorded temperature, as a number or a class ('warm', '10C').",missing-from-record,SAMN13631173
+31,Salinity,fail,,,,"A recorded number. The unit is noted, not yet required.",missing-from-record,SAMN13631173
+31,Dissolved oxygen,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMN13631173
+31,Water phase (fresh / brackish / sea water),fail,,,,"Fresh, brackish or sea water, as a word (also inside the life stage) or as a salinity number (Venice System: < 0.5 fresh, 0.5-30 brackish, >= 30 sea).",missing-from-record,SAMN13631173
+31,Health status,fail,,,,Any health or disease state of the sampled animal.,missing-from-record,SAMN13631173
+31,Treatments (yes / no),pass,treatment = ISAV,,,Yes / no on whether a treatment was applied; a description also counts (implies yes). Farmed and experimental fish only.,,SAMN13631173
+31,Sampling date,fail,,,,"ISO 8601 date: YYYY, YYYY-MM or YYYY-MM-DD, or a range.",missing-from-record,SAMN13631173
+32,Species,pass,organism = Salmo salar,,,"A taxon name (binomial) or an NCBI taxonomy ID. Gate: if it fails, the layer is not interpretable.",,SAMEA4800087
+32,Sampling location,pass,geo_loc_name = Norway,,,"Any location value: country, region, place or coordinates (granularity not yet scored).",,SAMEA4800087
+32,Farm / site identity,fail,,,,"Any identifier or name of the farm or site, alone or with its unit ('LetSea Tank: Tiger'). Farmed and experimental fish only.",missing-from-record,SAMEA4800087
+32,Stocking date (current unit / phase),fail,,,,"ISO 8601 date with at least the month (YYYY-MM), earlier than the sampling date. Farmed and experimental fish only.",missing-from-standard,SAMEA4800087
+32,Mortality (rate and window),fail,,,,"A value as % (or a count with stock size), a time window as ISO 8601 duration or date range, and a reference level (unit, cohort, site ...).",missing-from-standard,SAMEA4800087
+32,Parasite load (conditional),fail,,,,"Parasite taxon, a number, a metric (mean per fish, prevalence %) and a date or period. Only where a monitored parasite exists (not wild, not closed / RAS).",missing-from-record,SAMEA4800087
+32,Origin (wild / farmed / experimental),fail,,,,"Wild, farmed or experimental, as a word or a recognisable description ('Domesticated diploid', 'aquaculture facilities').",missing-from-record,SAMEA4800087
+32,Production system,fail,,,,"One of: sea cage, closed containment, RAS, flow-through, pond, tank, hatchery. Farmed and experimental fish only.",missing-from-record,SAMEA4800087
+32,Batch / cohort,fail,,,,"Any batch, cohort or year-class identifier. Farmed and experimental fish only.",missing-from-standard,SAMEA4800087
+32,Hatchery / juvenile origin,fail,,,,"Any hatchery, juvenile origin or provider of the fish. Farmed fish (or unknown origin) only.",missing-from-record,SAMEA4800087
+32,Strain / genetic line,fail,,,,"A named strain, breeding line or population. Not the species name, not an origin word ('wild', 'farmed'; counted for origin) and not 'wild type' (a genotype).",missing-from-record,SAMEA4800087
+32,"Stock genetic type (ploidy, sex composition)",fail,,,,"A ploidy or sex-composition term for the stock: diploid, triploid, double haploid, isogenic, all-female, mixed-sex. Farmed and experimental fish only.",missing-from-record,SAMEA4800087
+32,Age / fertilisation or hatching date,fail,,,,"A fertilisation or hatching date (ISO 8601), or an age as a number; a time unit (hours, days, months, years, degree-days) is noted, not yet required. A life stage ('juvenile') or a year class does not count.",missing-from-record,SAMEA4800087
+32,Body weight / length,fail,,,,"A recorded number for weight or length. The unit is noted, not yet required.",missing-from-record,SAMEA4800087
+32,Stocking density / biomass,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA4800087
+32,Diet / feed type,fail,,,,Any description of the feed or diet. Farmed and experimental fish only.,missing-from-record,SAMEA4800087
+32,Feeding regime / fasting,fail,,,,Any feeding schedule or fasting information. Farmed and experimental fish only.,missing-from-record,SAMEA4800087
+32,Water temperature,fail,,,,"Any recorded temperature, as a number or a class ('warm', '10C').",missing-from-record,SAMEA4800087
+32,Salinity,fail,,,,"A recorded number. The unit is noted, not yet required.",missing-from-record,SAMEA4800087
+32,Dissolved oxygen,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA4800087
+32,Water phase (fresh / brackish / sea water),fail,,,,"Fresh, brackish or sea water, as a word (also inside the life stage) or as a salinity number (Venice System: < 0.5 fresh, 0.5-30 brackish, >= 30 sea).",missing-from-record,SAMEA4800087
+32,Health status,fail,,,,Any health or disease state of the sampled animal.,missing-from-record,SAMEA4800087
+32,Treatments (yes / no),fail,,,,Yes / no on whether a treatment was applied; a description also counts (implies yes). Farmed and experimental fish only.,missing-from-record,SAMEA4800087
+32,Sampling date,pass,collection_date = 2017-01,,,"ISO 8601 date: YYYY, YYYY-MM or YYYY-MM-DD, or a range.",,SAMEA4800087
+34,Species,pass,organism = Salmo salar,,,"A taxon name (binomial) or an NCBI taxonomy ID. Gate: if it fails, the layer is not interpretable.",,SAMEA112750560
+34,Sampling location,pass,geo_loc_name = Norway,,,"Any location value: country, region, place or coordinates (granularity not yet scored).",,SAMEA112750560
+34,Farm / site identity,pass,host storage container = LetSea Tank: SK2,,,"Any identifier or name of the farm or site, alone or with its unit ('LetSea Tank: Tiger'). Farmed and experimental fish only.",,SAMEA112750560
+34,Stocking date (current unit / phase),fail,,,,"ISO 8601 date with at least the month (YYYY-MM), earlier than the sampling date. Farmed and experimental fish only.",missing-from-standard,SAMEA112750560
+34,Mortality (rate and window),fail,,,,"A value as % (or a count with stock size), a time window as ISO 8601 duration or date range, and a reference level (unit, cohort, site ...).",missing-from-standard,SAMEA112750560
+34,Parasite load (conditional),fail,,,,"Parasite taxon, a number, a metric (mean per fish, prevalence %) and a date or period. Only where a monitored parasite exists (not wild, not closed / RAS).",missing-from-record,SAMEA112750560
+34,Origin (wild / farmed / experimental),fail,,,,"Wild, farmed or experimental, as a word or a recognisable description ('Domesticated diploid', 'aquaculture facilities').",missing-from-record,SAMEA112750560
+34,Production system,fail,,,,"One of: sea cage, closed containment, RAS, flow-through, pond, tank, hatchery. Farmed and experimental fish only.",missing-from-record,SAMEA112750560
+34,Batch / cohort,fail,,,,"Any batch, cohort or year-class identifier. Farmed and experimental fish only.",missing-from-standard,SAMEA112750560
+34,Hatchery / juvenile origin,fail,,,,"Any hatchery, juvenile origin or provider of the fish. Farmed fish (or unknown origin) only.",missing-from-record,SAMEA112750560
+34,Strain / genetic line,fail,,,,"A named strain, breeding line or population. Not the species name, not an origin word ('wild', 'farmed'; counted for origin) and not 'wild type' (a genotype).",missing-from-record,SAMEA112750560
+34,"Stock genetic type (ploidy, sex composition)",fail,,,,"A ploidy or sex-composition term for the stock: diploid, triploid, double haploid, isogenic, all-female, mixed-sex. Farmed and experimental fish only.",missing-from-record,SAMEA112750560
+34,Age / fertilisation or hatching date,fail,,,,"A fertilisation or hatching date (ISO 8601), or an age as a number; a time unit (hours, days, months, years, degree-days) is noted, not yet required. A life stage ('juvenile') or a year class does not count.",missing-from-record,SAMEA112750560
+34,Body weight / length,pass,host_tot_mass = 2235,,,"A recorded number for weight or length. The unit is noted, not yet required.",,SAMEA112750560
+34,Stocking density / biomass,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA112750560
+34,Diet / feed type,pass,host_diet = Seaweed,,,Any description of the feed or diet. Farmed and experimental fish only.,,SAMEA112750560
+34,Feeding regime / fasting,fail,,,,Any feeding schedule or fasting information. Farmed and experimental fish only.,missing-from-record,SAMEA112750560
+34,Water temperature,pass,host storage container temperature = 12.76,,,"Any recorded temperature, as a number or a class ('warm', '10C').",,SAMEA112750560
+34,Salinity,fail,,,,"A recorded number. The unit is noted, not yet required.",missing-from-record,SAMEA112750560
+34,Dissolved oxygen,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA112750560
+34,Water phase (fresh / brackish / sea water),fail,,,,"Fresh, brackish or sea water, as a word (also inside the life stage) or as a salinity number (Venice System: < 0.5 fresh, 0.5-30 brackish, >= 30 sea).",missing-from-record,SAMEA112750560
+34,Health status,pass,host disease status = Wounded:-,,,Any health or disease state of the sampled animal.,,SAMEA112750560
+34,Treatments (yes / no),fail,,,,Yes / no on whether a treatment was applied; a description also counts (implies yes). Farmed and experimental fish only.,missing-from-record,SAMEA112750560
+34,Sampling date,pass,collection_date = 2022-04-04,,,"ISO 8601 date: YYYY, YYYY-MM or YYYY-MM-DD, or a range.",,SAMEA112750560
+36,Species,pass,organism = Salmo salar,,,"A taxon name (binomial) or an NCBI taxonomy ID. Gate: if it fails, the layer is not interpretable.",,SAMN40889613
+36,Sampling location,fail,,,,"Any location value: country, region, place or coordinates (granularity not yet scored).",missing-from-record,SAMN40889613
+36,Farm / site identity,fail,,,,"Any identifier or name of the farm or site, alone or with its unit ('LetSea Tank: Tiger'). Farmed and experimental fish only.",missing-from-record,SAMN40889613
+36,Stocking date (current unit / phase),fail,,,,"ISO 8601 date with at least the month (YYYY-MM), earlier than the sampling date. Farmed and experimental fish only.",missing-from-standard,SAMN40889613
+36,Mortality (rate and window),fail,,,,"A value as % (or a count with stock size), a time window as ISO 8601 duration or date range, and a reference level (unit, cohort, site ...).",missing-from-standard,SAMN40889613
+36,Parasite load (conditional),fail,,,,"Parasite taxon, a number, a metric (mean per fish, prevalence %) and a date or period. Only where a monitored parasite exists (not wild, not closed / RAS).",missing-from-record,SAMN40889613
+36,Origin (wild / farmed / experimental),fail,,,,"Wild, farmed or experimental, as a word or a recognisable description ('Domesticated diploid', 'aquaculture facilities').",missing-from-record,SAMN40889613
+36,Production system,fail,,,,"One of: sea cage, closed containment, RAS, flow-through, pond, tank, hatchery. Farmed and experimental fish only.",missing-from-record,SAMN40889613
+36,Batch / cohort,fail,,,,"Any batch, cohort or year-class identifier. Farmed and experimental fish only.",missing-from-standard,SAMN40889613
+36,Hatchery / juvenile origin,pass,biomaterial_provider = 77-ETN-23,,,"Any hatchery, juvenile origin or provider of the fish. Farmed fish (or unknown origin) only.",,SAMN40889613
+36,Strain / genetic line,fail,,,,"A named strain, breeding line or population. Not the species name, not an origin word ('wild', 'farmed'; counted for origin) and not 'wild type' (a genotype).",missing-from-record,SAMN40889613
+36,"Stock genetic type (ploidy, sex composition)",fail,,,,"A ploidy or sex-composition term for the stock: diploid, triploid, double haploid, isogenic, all-female, mixed-sex. Farmed and experimental fish only.",missing-from-record,SAMN40889613
+36,Age / fertilisation or hatching date,fail,,,,"A fertilisation or hatching date (ISO 8601), or an age as a number; a time unit (hours, days, months, years, degree-days) is noted, not yet required. A life stage ('juvenile') or a year class does not count.",missing-from-record,SAMN40889613
+36,Body weight / length,fail,,,,"A recorded number for weight or length. The unit is noted, not yet required.",missing-from-record,SAMN40889613
+36,Stocking density / biomass,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMN40889613
+36,Diet / feed type,fail,,,,Any description of the feed or diet. Farmed and experimental fish only.,missing-from-record,SAMN40889613
+36,Feeding regime / fasting,fail,,,,Any feeding schedule or fasting information. Farmed and experimental fish only.,missing-from-record,SAMN40889613
+36,Water temperature,fail,,,,"Any recorded temperature, as a number or a class ('warm', '10C').",missing-from-record,SAMN40889613
+36,Salinity,fail,,,,"A recorded number. The unit is noted, not yet required.",missing-from-record,SAMN40889613
+36,Dissolved oxygen,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMN40889613
+36,Water phase (fresh / brackish / sea water),fail,,,,"Fresh, brackish or sea water, as a word (also inside the life stage) or as a salinity number (Venice System: < 0.5 fresh, 0.5-30 brackish, >= 30 sea).",missing-from-record,SAMN40889613
+36,Health status,fail,,,,Any health or disease state of the sampled animal.,missing-from-record,SAMN40889613
+36,Treatments (yes / no),fail,,,,Yes / no on whether a treatment was applied; a description also counts (implies yes). Farmed and experimental fish only.,missing-from-record,SAMN40889613
+36,Sampling date,fail,,,,"ISO 8601 date: YYYY, YYYY-MM or YYYY-MM-DD, or a range.",missing-from-record,SAMN40889613
+40,Species,pass,organism = Salmo salar,,,"A taxon name (binomial) or an NCBI taxonomy ID. Gate: if it fails, the layer is not interpretable.",,SAMEA117983887
+40,Sampling location,pass,geo_loc_name = Chile,,,"Any location value: country, region, place or coordinates (granularity not yet scored).",,SAMEA117983887
+40,Farm / site identity,fail,,,,"Any identifier or name of the farm or site, alone or with its unit ('LetSea Tank: Tiger'). Farmed and experimental fish only.",missing-from-record,SAMEA117983887
+40,Stocking date (current unit / phase),fail,,,,"ISO 8601 date with at least the month (YYYY-MM), earlier than the sampling date. Farmed and experimental fish only.",missing-from-standard,SAMEA117983887
+40,Mortality (rate and window),fail,,,,"A value as % (or a count with stock size), a time window as ISO 8601 duration or date range, and a reference level (unit, cohort, site ...).",missing-from-standard,SAMEA117983887
+40,Parasite load (conditional),fail,,,,"Parasite taxon, a number, a metric (mean per fish, prevalence %) and a date or period. Only where a monitored parasite exists (not wild, not closed / RAS).",missing-from-record,SAMEA117983887
+40,Origin (wild / farmed / experimental),fail,,,,"Wild, farmed or experimental, as a word or a recognisable description ('Domesticated diploid', 'aquaculture facilities').",missing-from-record,SAMEA117983887
+40,Production system,fail,,,,"One of: sea cage, closed containment, RAS, flow-through, pond, tank, hatchery. Farmed and experimental fish only.",missing-from-record,SAMEA117983887
+40,Batch / cohort,fail,,,,"Any batch, cohort or year-class identifier. Farmed and experimental fish only.",missing-from-standard,SAMEA117983887
+40,Hatchery / juvenile origin,fail,,,,"Any hatchery, juvenile origin or provider of the fish. Farmed fish (or unknown origin) only.",missing-from-record,SAMEA117983887
+40,Strain / genetic line,fail,,,,"A named strain, breeding line or population. Not the species name, not an origin word ('wild', 'farmed'; counted for origin) and not 'wild type' (a genotype).",missing-from-record,SAMEA117983887
+40,"Stock genetic type (ploidy, sex composition)",fail,,,,"A ploidy or sex-composition term for the stock: diploid, triploid, double haploid, isogenic, all-female, mixed-sex. Farmed and experimental fish only.",missing-from-record,SAMEA117983887
+40,Age / fertilisation or hatching date,fail,,,,"A fertilisation or hatching date (ISO 8601), or an age as a number; a time unit (hours, days, months, years, degree-days) is noted, not yet required. A life stage ('juvenile') or a year class does not count.",missing-from-record,SAMEA117983887
+40,Body weight / length,fail,,,,"A recorded number for weight or length. The unit is noted, not yet required.",missing-from-record,SAMEA117983887
+40,Stocking density / biomass,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA117983887
+40,Diet / feed type,fail,,,,Any description of the feed or diet. Farmed and experimental fish only.,missing-from-record,SAMEA117983887
+40,Feeding regime / fasting,fail,,,,Any feeding schedule or fasting information. Farmed and experimental fish only.,missing-from-record,SAMEA117983887
+40,Water temperature,fail,,,,"Any recorded temperature, as a number or a class ('warm', '10C').",missing-from-record,SAMEA117983887
+40,Salinity,fail,,,,"A recorded number. The unit is noted, not yet required.",missing-from-record,SAMEA117983887
+40,Dissolved oxygen,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMEA117983887
+40,Water phase (fresh / brackish / sea water),pass,env_broad_scale = Seawater,,,"Fresh, brackish or sea water, as a word (also inside the life stage) or as a salinity number (Venice System: < 0.5 fresh, 0.5-30 brackish, >= 30 sea).",,SAMEA117983887
+40,Health status,fail,,,,Any health or disease state of the sampled animal.,missing-from-record,SAMEA117983887
+40,Treatments (yes / no),fail,,,,Yes / no on whether a treatment was applied; a description also counts (implies yes). Farmed and experimental fish only.,missing-from-record,SAMEA117983887
+40,Sampling date,pass,collection_date = 2021-05-17,,,"ISO 8601 date: YYYY, YYYY-MM or YYYY-MM-DD, or a range.",,SAMEA117983887
+41,Species,pass,organism = Salmo salar,,,"A taxon name (binomial) or an NCBI taxonomy ID. Gate: if it fails, the layer is not interpretable.",,SAMN12206432
+41,Sampling location,fail,,,,"Any location value: country, region, place or coordinates (granularity not yet scored).",missing-from-record,SAMN12206432
+41,Farm / site identity,fail,,,,"Any identifier or name of the farm or site, alone or with its unit ('LetSea Tank: Tiger'). Farmed and experimental fish only.",missing-from-record,SAMN12206432
+41,Stocking date (current unit / phase),fail,,,,"ISO 8601 date with at least the month (YYYY-MM), earlier than the sampling date. Farmed and experimental fish only.",missing-from-standard,SAMN12206432
+41,Mortality (rate and window),fail,,,,"A value as % (or a count with stock size), a time window as ISO 8601 duration or date range, and a reference level (unit, cohort, site ...).",missing-from-standard,SAMN12206432
+41,Parasite load (conditional),fail,,,,"Parasite taxon, a number, a metric (mean per fish, prevalence %) and a date or period. Only where a monitored parasite exists (not wild, not closed / RAS).",missing-from-record,SAMN12206432
+41,Origin (wild / farmed / experimental),fail,,,,"Wild, farmed or experimental, as a word or a recognisable description ('Domesticated diploid', 'aquaculture facilities').",missing-from-record,SAMN12206432
+41,Production system,fail,,,,"One of: sea cage, closed containment, RAS, flow-through, pond, tank, hatchery. Farmed and experimental fish only.",missing-from-record,SAMN12206432
+41,Batch / cohort,fail,,,,"Any batch, cohort or year-class identifier. Farmed and experimental fish only.",missing-from-standard,SAMN12206432
+41,Hatchery / juvenile origin,fail,,,,"Any hatchery, juvenile origin or provider of the fish. Farmed fish (or unknown origin) only.",missing-from-record,SAMN12206432
+41,Strain / genetic line,fail,,,,"A named strain, breeding line or population. Not the species name, not an origin word ('wild', 'farmed'; counted for origin) and not 'wild type' (a genotype).",missing-from-record,SAMN12206432
+41,"Stock genetic type (ploidy, sex composition)",fail,,,,"A ploidy or sex-composition term for the stock: diploid, triploid, double haploid, isogenic, all-female, mixed-sex. Farmed and experimental fish only.",missing-from-record,SAMN12206432
+41,Age / fertilisation or hatching date,fail,,,,"A fertilisation or hatching date (ISO 8601), or an age as a number; a time unit (hours, days, months, years, degree-days) is noted, not yet required. A life stage ('juvenile') or a year class does not count.",missing-from-record,SAMN12206432
+41,Body weight / length,fail,,,,"A recorded number for weight or length. The unit is noted, not yet required.",missing-from-record,SAMN12206432
+41,Stocking density / biomass,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMN12206432
+41,Diet / feed type,fail,,,,Any description of the feed or diet. Farmed and experimental fish only.,missing-from-record,SAMN12206432
+41,Feeding regime / fasting,fail,,,,Any feeding schedule or fasting information. Farmed and experimental fish only.,missing-from-record,SAMN12206432
+41,Water temperature,fail,,,,"Any recorded temperature, as a number or a class ('warm', '10C').",missing-from-record,SAMN12206432
+41,Salinity,fail,,,,"A recorded number. The unit is noted, not yet required.",missing-from-record,SAMN12206432
+41,Dissolved oxygen,fail,,,,"A recorded number. The unit is noted, not yet required. Farmed and experimental fish only.",missing-from-record,SAMN12206432
+41,Water phase (fresh / brackish / sea water),fail,,,,"Fresh, brackish or sea water, as a word (also inside the life stage) or as a salinity number (Venice System: < 0.5 fresh, 0.5-30 brackish, >= 30 sea).",missing-from-record,SAMN12206432
+41,Health status,pass,disease = infected,,,Any health or disease state of the sampled animal.,,SAMN12206432
+41,Treatments (yes / no),fail,,,,Yes / no on whether a treatment was applied; a description also counts (implies yes). Farmed and experimental fish only.,missing-from-record,SAMN12206432
+41,Sampling date,fail,,,,"ISO 8601 date: YYYY, YYYY-MM or YYYY-MM-DD, or a range.",missing-from-record,SAMN12206432

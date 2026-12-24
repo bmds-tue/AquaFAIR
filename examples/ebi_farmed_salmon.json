@@ -1,0 +1,149 @@
+{
+  "accession": "SAMEA000000001",
+  "name": "synthetic example - not a real record",
+  "taxId": 8030,
+  "release": "2024-03-01T00:00:00Z",
+  "update": "2024-03-05T00:00:00Z",
+  "domain": "self.ExampleLab",
+  "characteristics": {
+    "organism": [
+      {
+        "text": "Salmo salar",
+        "ontologyTerms": [
+          "http://purl.obolibrary.org/obo/NCBITaxon_8030"
+        ]
+      }
+    ],
+    "checklist": [
+      {
+        "text": "FAANG organism"
+      }
+    ],
+    "geo_loc_name": [
+      {
+        "text": "Norway: Hordaland"
+      }
+    ],
+    "lat_lon": [
+      {
+        "text": "60.39 N 5.32 E"
+      }
+    ],
+    "collection_date": [
+      {
+        "text": "2023-09-14"
+      }
+    ],
+    "env_medium": [
+      {
+        "text": "sea water",
+        "ontologyTerms": [
+          "http://purl.obolibrary.org/obo/ENVO_00002149"
+        ]
+      }
+    ],
+    "temperature": [
+      {
+        "text": "11.5",
+        "unit": "degree Celsius"
+      }
+    ],
+    "salinity": [
+      {
+        "text": "33",
+        "unit": "psu"
+      }
+    ],
+    "developmental stage": [
+      {
+        "text": "adult"
+      }
+    ],
+    "sex": [
+      {
+        "text": "not collected"
+      }
+    ],
+    "organism part": [
+      {
+        "text": "gill",
+        "ontologyTerms": [
+          "http://purl.obolibrary.org/obo/UBERON_0002535"
+        ]
+      }
+    ],
+    "diet": [
+      {
+        "text": "commercial pellet"
+      }
+    ],
+    "production system": [
+      {
+        "text": "open net pen"
+      }
+    ],
+    "farm_id": [
+      {
+        "text": "SITE-07"
+      }
+    ],
+    "stocking_date": [
+      {
+        "text": "2023-04"
+      }
+    ],
+    "mortality": [
+      {
+        "text": "1.8 %"
+      }
+    ],
+    "sea lice": [
+      {
+        "text": "Lepeophtheirus salmonis 0.3 adult females per fish"
+      }
+    ],
+    "license": [
+      {
+        "text": "CC-BY-4.0"
+      }
+    ],
+    "origin": [
+      {
+        "text": "farmed"
+      }
+    ],
+    "mortality_period": [
+      {
+        "text": "P30D"
+      }
+    ],
+    "mortality_reference_level": [
+      {
+        "text": "cohort"
+      }
+    ],
+    "weight": [
+      {
+        "text": "3200",
+        "unit": "g"
+      }
+    ],
+    "health_status": [
+      {
+        "text": "healthy"
+      }
+    ],
+    "treatment": [
+      {
+        "text": "no"
+      }
+    ]
+  },
+  "relationships": [
+    {
+      "source": "SAMEA000000001",
+      "type": "derived from",
+      "target": "SAMEA000000000"
+    }
+  ]
+}

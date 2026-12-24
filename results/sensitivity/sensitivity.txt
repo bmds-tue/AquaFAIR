@@ -1,0 +1,22 @@
+Weight sensitivity on 28,410 records (results from rubric v3.4.0)
+
+== Layer 1b Generic ==
+  equal  mean 19.3%  median 20.0%  max 60.0%  rank correlation with tier 1.000
+  tier   mean 15.1%  median 15.4%  max 53.8%  rank correlation with tier 1.000
+  steep  mean 10.8%  median 10.5%  max 47.4%  rank correlation with tier 1.000
+
+== Layer 2 Specific ==
+  equal  mean 16.8%  median 17.6%  max 82.4%  rank correlation with tier 0.944
+  tier   mean 20.6%  median 20.0%  max 80.0%  rank correlation with tier 1.000
+  steep  mean 23.3%  median 20.6%  max 76.5%  rank correlation with tier 0.976
+
+== Layer 3 AquaFAIR ==
+  equal  mean 11.9%  median 12.5%  max 69.6%  rank correlation with tier 0.977
+  tier   mean 14.9%  median 13.7%  max 74.0%  rank correlation with tier 1.000
+  steep  mean 18.4%  median 15.9%  max 75.8%  rank correlation with tier 0.989
+
+Independent of weights: 26,937 records (94.8%) contain none of the six farm-level fields (farm site, production system, stocking date, cohort, mortality, parasite load).
+Layer 1a Repository maturity levels (weight-independent): L0 2 (0.0%), L3 28,408 (100.0%)
+Layer 1b Generic maturity levels (weight-independent): L0 28,410 (100.0%)
+Layer 2 Specific maturity levels (weight-independent): L0 17,085 (60.1%), L1 11,325 (39.9%)
+Layer 3 AquaFAIR maturity levels (weight-independent): L0 28,410 (100.0%)

@@ -1,0 +1,50 @@
+Robustness checks on 28,410 records (results from rubric v3.4.0)
+
+Between-layer Spearman rank correlation of record scores (tier weights):
+  generic vs specific: 0.111
+  generic vs aquafair: 0.207
+  specific vs aquafair: 0.833
+
+Origin evidence: farm 6,812, wild 1,103, unknown 20,495
+
+== All records (main result): 28,410 records ==
+  Layer 3 mean 14.9%, median 13.7%
+  none of the six farm-level fields: 26,937 (94.8%)
+  missing from standard: 83,690 of 595,274 failed items (14.1%)
+  farm_site_id       pass  1,364 / 27,905 (4.9%)
+  production_system  pass     84 / 27,905 (0.3%)
+  stocking_date      pass      0 / 27,905 (0.0%)
+  batch_cohort_id    pass     25 / 27,905 (0.1%)
+  mortality          pass      0 / 27,905 (0.0%)
+  parasite_load      pass      0 / 27,821 (0.0%)
+  hatchery_origin    pass  1,817 / 27,753 (6.5%)
+  treatments         pass  3,166 / 27,905 (11.3%)
+  stocking_density   pass     84 / 27,905 (0.3%)
+
+== Records with farm evidence: 6,812 records ==
+  Layer 3 mean 19.3%, median 13.7%
+  none of the six farm-level fields: 5,515 (81.0%)
+  missing from standard: 20,381 of 136,463 failed items (14.9%)
+  farm_site_id       pass  1,200 /  6,798 (17.7%)
+  production_system  pass     84 /  6,798 (1.2%)
+  stocking_date      pass      0 /  6,798 (0.0%)
+  batch_cohort_id    pass     13 /  6,798 (0.2%)
+  mortality          pass      0 /  6,798 (0.0%)
+  parasite_load      pass      0 /  6,714 (0.0%)
+  hatchery_origin    pass    754 /  6,646 (11.3%)
+  treatments         pass  1,028 /  6,798 (15.1%)
+  stocking_density   pass     84 /  6,798 (1.2%)
+
+== Records with unknown origin: 20,495 records ==
+  Layer 3 mean 13.2%, median 13.7%
+  none of the six farm-level fields: 20,320 (99.1%)
+  missing from standard: 61,474 of 441,940 failed items (13.9%)
+  farm_site_id       pass    164 / 20,495 (0.8%)
+  production_system  pass      0 / 20,495 (0.0%)
+  stocking_date      pass      0 / 20,495 (0.0%)
+  batch_cohort_id    pass     11 / 20,495 (0.1%)
+  mortality          pass      0 / 20,495 (0.0%)
+  parasite_load      pass      0 / 20,495 (0.0%)
+  hatchery_origin    pass  1,062 / 20,495 (5.2%)
+  treatments         pass  2,041 / 20,495 (10.0%)
+  stocking_density   pass      0 / 20,495 (0.0%)

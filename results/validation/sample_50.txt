@@ -1,0 +1,1843 @@
+### 1 SAMN40250133 (package Model.organism.animal.1.0)
+  strain = RVF20171SW_217
+  ecotype = 1SW
+  age = missing
+  dev_stage = Adult
+  collection_date = 2017
+  geo_loc_name = Canada:Quebec,River du Vieux Fort
+  sex = female
+  tissue = Fin clip
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Canada:Quebec,River du Vieux Fort]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: pass [strain = RVF20171SW_217]
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2017]
+### 2 SAMEA122852748 (package Generic.1.0)
+  scientific name = Salmo salar
+  last_updated_by = EVA
+  species = Salmo salar
+  collection_date = 2021
+  taxId = 8030
+  sex = male
+  tissue = adipose fin
+  tissue_type = adipose fin
+  geo_loc_name = Norway
+  geographic location (country and/or sea) = Norway
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Norway]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2021]
+### 3 SAMEA112750442 (package Generic.1.0)
+  ENA-CHECKLIST = ERC000052
+  ENA-FIRST-PUBLIC = 2023-04-21
+  ENA-LAST-UPDATE = 2023-04-21
+  External Id = SAMEA112750442
+  INSDC center alias = UNIVERSITY OF COPENHAGEN
+  INSDC center name = UNIVERSITY OF COPENHAGEN
+  INSDC first public = 2023-04-21T12:19:59Z
+  INSDC last update = 2023-04-21T12:19:59Z
+  INSDC status = public
+  Submitter Id = SD04_08C1a_16S
+  adapters = AGATCGGAAGAGCACACGTCTGAACTCCAGTCA;AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+  collection_date = 2022-01-05
+  common name = Atlantic salmon
+  geo_loc_name = Norway
+  geographic location (country and/or sea) = Norway
+  geographic location (latitude) = 66.079905
+  geographic location (longitude) = 12.587848
+  geographic location (region and locality) = Dønna; Nordland county
+  host_tissue_sampled = Distal gut content
+  host body site = Distal gut content
+  host_common_name = Atlantic salmon
+  host_diet = Seaweed
+  host diet treatment = SK2 SD Fermented seaweed 2.0%
+  host diet treatment concentration = 2.0
+  host disease status = Wounded:-
+  host gutted mass = 1320
+  host_length = 49
+  host = Salmo salar
+  host scientific name = Salmo salar
+  host storage container = LetSea Tank: SK2
+  host storage container pH = 7.05
+  host storage container temperature = 12.76
+  host_subject_id = SD04.08
+  host_taxid = 8030
+  host_tot_mass = 1545
+  host total mass = 1545
+  library name = BEST
+  library selection = PCR
+  nucleic acid extraction = D-rex protocol
+  project = HoloFood
+  project_name = Holofood Salmon 16S amplicon sequencing
+  reference host genome for decontamination = GCA_000000000.0
+  sample_name = SD04_08C1a_16S
+  sample storage buffer = Shield
+  sample storage container = 2ml E-matrix
+  samp_store_loc = UCPH
+  sample storage location = UCPH
+  samp_store_temp = -20
+  sample storage temperature = -20
+  samp_vol_we_dna_ext = 0.2
+  sample volume or weight for DNA extraction = 0.2
+  scientific_name = Salmo salar
+  sequencing method = Illumina MiSeq
+  trial timepoint = 91
+  lat_lon = 66.079905 12.587848
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Norway]
+  >> farm_site_id: pass [host storage container = LetSea Tank: SK2]
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: pass [host_tot_mass = 1545]
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: pass [host_diet = Seaweed]
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: pass [host storage container temperature = 12.76]
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: pass [host disease status = Wounded:-]
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2022-01-05]
+### 4 SAMN48183018 (package Model.organism.animal.1.0)
+  isolate = PTN_939_000001798976
+  dev_stage = post_smolt
+  collection_date = 2020-12
+  geo_loc_name = Canada: New Brunswick
+  sex = male
+  tissue = Head_kidney
+  Sample id = sample57
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Canada: New Brunswick]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2020-12]
+### 5 SAMEA112369616 (package Generic.1.0)
+  ENA-CHECKLIST = ERC000052
+  ENA-FIRST-PUBLIC = 2023-03-22
+  ENA-LAST-UPDATE = 2023-03-22
+  External Id = SAMEA112369616
+  INSDC center alias = UNIVERSITY OF COPENHAGEN
+  INSDC center name = UNIVERSITY OF COPENHAGEN
+  INSDC first public = 2023-03-22T12:24:21Z
+  INSDC last update = 2023-03-22T12:24:21Z
+  INSDC status = public
+  Submitter Id = SA06_29B1a_hostT
+  adapters = AGATCGGAAGAGCACACGTCTGAACTCCAGTCA;AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+  collection_date = 2019-08-12
+  common name = Atlantic salmon
+  geo_loc_name = Norway
+  geographic location (country and/or sea) = Norway
+  geographic location (latitude) = 66.079905
+  geographic location (longitude) = 12.587848
+  geographic location (region and locality) = Dønna; Nordland county
+  host_tissue_sampled = Distal gut tissue
+  host body site = Distal gut tissue
+  host_common_name = Atlantic salmon
+  host_diet = Fermented algae meal (added in in oil coating)
+  host diet treatment = Tiger SA Seaweed 0%
+  host diet treatment concentration = 0
+  host disease status = Wounded:-
+  host gutted mass = 550.00
+  host_length = 37.00
+  host = Salmo salar
+  host scientific name = Salmo salar
+  host storage container = LetSea Tank: Tiger
+  host storage container pH = 7.05
+  host storage container temperature = 12.76
+  host_subject_id = SA06.29
+  host_taxid = 8030
+  host_tot_mass = 630.60
+  host total mass = 630.60
+  library name = Illumina Ribo-Zero Plus rRNA Depletion Kit + NEB Next Ultra RNA Library Prep Kit
+  library selection = rRNA depletion + strand specific library
+  nucleic acid extraction = D-rex protocol
+  project_name = HoloFood Salmon - Host Transcriptome
+  reference host genome for decontamination = GCA_000000000.0
+  sample_name = SA06_29B1a_hostT
+  sample storage buffer = RNAlater
+  sample storage container = 2ml
+  samp_store_loc = UCPH
+  sample storage location = UCPH
+  samp_store_temp = -20
+  sample storage temperature = -20
+  samp_vol_we_dna_ext = 0.2
+  sample volume or weight for DNA extraction = 0.2
+  scientific_name = Salmo salar
+  sequencing method = Illumina Novaseq 6000
+  trial timepoint = 60
+  lat_lon = 66.079905 12.587848
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Norway]
+  >> farm_site_id: pass [host storage container = LetSea Tank: Tiger]
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: pass [host_tot_mass = 630.60]
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: pass [host_diet = Fermented algae meal (added in in oil coating)]
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: pass [host storage container temperature = 12.76]
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: pass [host disease status = Wounded:-]
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2019-08-12]
+### 6 SAMEA112146657 (package Generic.1.0)
+  ENA-CHECKLIST = ERC000011
+  ENA-FIRST-PUBLIC = 2022-12-13
+  ENA-LAST-UPDATE = 2022-12-13
+  External Id = SAMEA112146657
+  INSDC center alias = UNIVERSITY OF BERGEN
+  INSDC center name = UNIVERSITY OF BERGEN
+  INSDC first public = 2022-12-13T00:42:45Z
+  INSDC last update = 2022-12-13T00:42:45Z
+  INSDC status = public
+  Submitter Id = JVH_96
+  common name = Atlantic salmon
+  sample_name = JVH_96
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 7 SAMEA13568255 (package Generic.1.0)
+  ENA first public = 2022-03-24
+  ENA last update = 2022-03-24
+  ENA-CHECKLIST = ERC000011
+  External Id = SAMEA13568255
+  INSDC center alias = NMBU
+  INSDC center name = Norwegian University of Life Sciences
+  INSDC first public = 2022-03-24T04:26:50Z
+  INSDC last update = 2022-03-24T04:26:50Z
+  INSDC status = public
+  Submitter Id = Plate08F11
+  common name = Atlantic salmon
+  sample_name = Plate08F11
+  tissue = gill
+  tissue type = gill
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 8 SAMEA116299489 (package Generic.1.0)
+  ENA first public = 2024-10-30
+  ENA-CHECKLIST = ERC000011
+  INSDC center name = UNIVERSITY OF BERGEN
+  INSDC status = public
+  Submitter Id = JVH085
+  collection_date = 2022
+  common name = Atlantic salmon
+  geo_loc_name = Norway
+  geographic location (country and/or sea) = Norway
+  sample_name = JVH085
+  scientific_name = Salmo salar
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Norway]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2022]
+### 9 SAMN30881624 (package Model.organism.animal.1.0)
+  strain = Atlantic salmon
+  ecotype = Tasmanian
+  dev_stage = smolt
+  sex = female
+  tissue = gill
+  sample time hatchery IDs = sample:414--38,time:5,hatchery:A
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: pass [sample time hatchery IDs = sample:414--38,time:5,hatchery:A]
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 10 SAMEA13568294 (package Generic.1.0)
+  ENA first public = 2022-03-24
+  ENA last update = 2022-03-24
+  ENA-CHECKLIST = ERC000011
+  External Id = SAMEA13568294
+  INSDC center alias = NMBU
+  INSDC center name = Norwegian University of Life Sciences
+  INSDC first public = 2022-03-24T00:43:22Z
+  INSDC last update = 2022-03-24T00:43:22Z
+  INSDC status = public
+  Submitter Id = Plate03C10
+  common name = Atlantic salmon
+  sample_name = Plate03C10
+  tissue = gill
+  tissue type = gill
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 11 SAMEA122193652 (package Generic.1.0)
+  ENA first public = 2026-05-15
+  ENA-CHECKLIST = ERC000011:1.3
+  INSDC center name = GRDI GenARCC
+  INSDC status = public
+  Submitter Id = 019d6e5d-aaf7-7250-9450-6646b8e765c3
+  collection_date = 2019
+  common name = Atlantic salmon
+  geo_loc_name = Canada
+  geographic location (country and/or sea) = Canada
+  sample_name = 019d6e5d-aaf7-7250-9450-6646b8e765c3
+  scientific_name = Salmo salar
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Canada]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2019]
+### 12 SAMN11791780 (package Model.organism.animal.1.0)
+  breed = SalmoBreed
+  dev_stage = parr
+  sex = not applicable
+  tissue = heart
+  breeding_method = L-gEBV
+  death_date = 2016.08.22
+  disease = pancreas disease
+  disease_stage = W0
+  stud_book_number = 2016041947FCCA
+  treatment = naive
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: pass [breed = SalmoBreed]
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: pass [disease = pancreas disease]
+  >> treatments: pass [treatment = naive]
+  >> sampling_date: fail (missing-from-record)
+### 13 SAMEA114531459 (package Generic.1.0)
+  ENA first public = 2025-10-30
+  ENA-CHECKLIST = ERC000011
+  External Id = SAMEA114531459
+  INSDC center name = CENTER FOR EVOLUTIONARY HOLOGENOMICS
+  INSDC last update = 2023-10-25T09:38:05Z
+  INSDC status = public
+  Submitter Id = T3_ctr_tk2_HGm01
+  collection_date = 2021-06-29
+  common name = Atlantic salmon
+  geo_loc_name = Norway
+  geographic location (country and/or sea) = Norway
+  sample_name = T3_ctr_tk2_HGm01
+  scientific_name = Salmo salar
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Norway]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2021-06-29]
+### 14 SAMEA4118737 (package Generic.1.0)
+  BioSourceType = fresh_sample
+  sample_name = source 344
+  dev_stage = adult
+  developmental stage = adult
+  tissue = gill
+  organism part = gill
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 15 SAMEA5071788 (package Generic.1.0)
+  ENA-CHECKLIST = ERC000011
+  ENA-FIRST-PUBLIC = 2019-03-31T17:01:58Z
+  ENA-LAST-UPDATE = 2018-11-07T15:50:13Z
+  External Id = SAMEA5071788
+  INSDC center name = NORWEGIAN UNIVERSITY OF LIFE SCIENCES
+  INSDC first public = 2019-03-31T17:01:58Z
+  INSDC last update = 2018-11-07T15:50:13Z
+  INSDC status = public
+  Submitter Id = E-MTAB-7367:MC_D4_ALAch_1
+  age = 25
+  broker name = ArrayExpress
+  common name = Atlantic salmon
+  dev_stage = freshwater stage
+  developmental stage = freshwater stage
+  environmental history = media changed daily
+  genotype = wild type genotype
+  growth condition = precision cut liver slice culture
+  individual = fish 1
+  tissue = liver
+  organism part = liver
+  sample_name = E-MTAB-7367:MC_D4_ALAch_1
+  scientific_name = Salmo salar
+  sex = missing
+  strain = wild type
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: pass [dev_stage = freshwater stage]
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 16 SAMN18168904 (package Model.organism.animal.1.0)
+  strain = not applicable
+  isolate = not applicable
+  breed = not applicable
+  cultivar = not applicable
+  ecotype = not applicable
+  age = not collected
+  dev_stage = smolts
+  sex = not collected
+  tissue = head kidney
+  biomaterial_provider = sasa_0093
+  group = GREENHKLICEISA
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: pass [biomaterial_provider = sasa_0093]
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 17 SAMN43398210 (package Model.organism.animal.1.0)
+  strain = not applicable
+  isolate = not applicable
+  breed = not applicable
+  cultivar = not applicable
+  ecotype = not applicable
+  age = pre-smolt
+  collection_date = not applicable
+  geo_loc_name = not applicable
+  sex = not applicable
+  tissue = whole blood
+  replicate = RNA-seq of blood at Week 2 PRV G4 replicate 4
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 18 SAMEA122851886 (package Generic.1.0)
+  scientific name = Salmo salar
+  last_updated_by = EVA
+  species = Salmo salar
+  collection_date = 2021
+  taxId = 8030
+  sex = male
+  tissue = adipose fin
+  tissue_type = adipose fin
+  geo_loc_name = Norway
+  geographic location (country and/or sea) = Norway
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Norway]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2021]
+### 19 SAMN30881497 (package Model.organism.animal.1.0)
+  strain = Atlantic salmon
+  ecotype = Tasmanian
+  dev_stage = fingerling
+  sex = female
+  tissue = gill
+  sample time hatchery IDs = sample:132--133,time:1,hatchery:A
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: pass [sample time hatchery IDs = sample:132--133,time:1,hatchery:A]
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 20 SAMN48058100 (package Generic.1.0)
+  source_name = skin
+  tissue = skin
+  treatment = wild
+  time = 2
+  geo_loc_name = missing
+  collection_date = missing
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: pass [treatment = wild]
+  >> sampling_date: fail (missing-from-record)
+### 21 SAMN16457675 (package Model.organism.animal.1.0)
+  cultivar = Benchmark Genetics Chile
+  dev_stage = Smolt
+  sex = not collected
+  tissue = Liver
+  disease = Salmon Rickettsial Septicemia
+  disease_stage = 3dpi
+  fish_id = 60
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: pass [cultivar = Benchmark Genetics Chile]
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: pass [disease = Salmon Rickettsial Septicemia]
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 22 SAMEA114393560 (package Generic.1.0)
+  ENA first public = 2025-09-18
+  ENA-CHECKLIST = ERC000011
+  External Id = SAMEA114393560
+  INSDC center name = NORWEGIAN UNIVERSITY OF LIFE SCIENCES
+  INSDC last update = 2023-09-18T13:48:29Z
+  INSDC status = public
+  Submitter Id = sample_SS297
+  collection_date = 2018-01-06
+  common name = Atlantic salmon
+  geo_loc_name = Norway
+  geographic location (country and/or sea) = Norway
+  sample_name = sample_SS297
+  scientific_name = Salmo salar
+  tissue = gill
+  tissue_type = gill
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Norway]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2018-01-06]
+### 23 SAMEA2173149 (package Generic.1.0)
+  ENA-CHECKLIST = ERC000011
+  ENA-FIRST-PUBLIC = 2014-01-01
+  ENA-LAST-UPDATE = 2013-08-22
+  External Id = SAMEA2173149
+  INSDC center alias = ED
+  INSDC center name = University of Edinburgh
+  INSDC first public = 2014-01-01T17:02:15Z
+  INSDC last update = 2013-08-22T14:20:26Z
+  INSDC status = public
+  Submitter Id = Br5-43
+  anonymized_name = familly
+  common name = Atlantic salmon
+  sample_name = Br5-43
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 24 SAMN18168819 (package Model.organism.animal.1.0)
+  strain = not applicable
+  isolate = not applicable
+  breed = not applicable
+  cultivar = not applicable
+  ecotype = not applicable
+  age = not collected
+  dev_stage = smolts
+  sex = not collected
+  tissue = head kidney
+  biomaterial_provider = sasa_0008
+  group = GREENAHK
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: pass [biomaterial_provider = sasa_0008]
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 25 SAMN00168200 (package Generic.1.0)
+  sex = Female
+  tissue = Pituitary
+  tissue-type = Pituitary
+  dev_stage = Grilse vs Fully mature Adult
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 26 SAMEA122851762 (package Generic.1.0)
+  scientific name = Salmo salar
+  last_updated_by = EVA
+  species = Salmo salar
+  collection_date = 2021
+  taxId = 8030
+  sex = female
+  tissue = adipose fin
+  tissue_type = adipose fin
+  geo_loc_name = Norway
+  geographic location (country and/or sea) = Norway
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Norway]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2021]
+### 27 SAMN26733208 (package Model.organism.animal.1.0)
+  ecotype = anadromous
+  dev_stage = smolt
+  sex = not collected
+  tissue = gill
+  biomaterial_provider = Jonathan Velotta
+  birth_location = USDA National Cold Water Marine Aquaculture Center
+  treatment = Control
+  salinity = Seawater
+  filename = 32_S20_L001_R1_001.fastq
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: pass [birth_location = USDA National Cold Water Marine Aquaculture Center]
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (unreadable-by-tool)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: pass [salinity = Seawater]
+  >> health_status: fail (missing-from-record)
+  >> treatments: pass [treatment = Control]
+  >> sampling_date: fail (missing-from-record)
+### 28 SAMN16879383 (package Model.organism.animal.1.0)
+  isolate = S14_125
+  dev_stage = Post-smolt
+  sex = male
+  tissue = Liver
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 29 SAMEA13570173 (package Generic.1.0)
+  ENA first public = 2022-03-24
+  ENA last update = 2022-03-24
+  ENA-CHECKLIST = ERC000011
+  External Id = SAMEA13570173
+  INSDC center alias = NMBU
+  INSDC center name = Norwegian University of Life Sciences
+  INSDC first public = 2022-03-24T08:29:17Z
+  INSDC last update = 2022-03-24T08:29:17Z
+  INSDC status = public
+  Submitter Id = Plate_25_G4
+  common name = Atlantic salmon
+  sample_name = Plate_25_G4
+  tissue = gill
+  tissue type = gill
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 30 SAMEA104352 (package Generic.1.0)
+  BioSourceProvider = AQUAMAX EU PROJECT
+  BioSourceType = frozen_sample
+  sample_name = source Fam10_3
+  TimeUnit = weeks
+  age = 66
+  dev_stage = marine post-smolt
+  developmental stage = marine post-smolt
+  tissue = liver
+  organism part = liver
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: pass [dev_stage = marine post-smolt]
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 31 SAMN13631173 (package Model.organism.animal.1.0)
+  strain = not applicable
+  isolate = not applicable
+  breed = not applicable
+  dev_stage = 24 hpi
+  sex = not applicable
+  tissue = kidney cells
+  cell_line = ASK
+  treatment = ISAV
+  replicate = biological replicate 3
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: pass [treatment = ISAV]
+  >> sampling_date: fail (missing-from-record)
+### 32 SAMEA4800087 (package Generic.1.0)
+  ENA-CHECKLIST = ERC000024
+  ENA-FIRST-PUBLIC = 2019-01-09T17:03:32Z
+  ENA-LAST-UPDATE = 2018-07-21T10:27:15Z
+  External Id = SAMEA4800087
+  INSDC center name = Nord University
+  INSDC first public = 2019-01-09T17:03:32Z
+  INSDC last update = 2018-07-21T10:27:15Z
+  INSDC status = public
+  Submitter Id = RIIIW1
+  collection_date = 2017-01
+  common name = Atlantic salmon
+  geo_loc_name = Norway
+  geographic location (country and/or sea) = Norway
+  geographic location (depth) = 3
+  geographic location (latitude) = 67.2804
+  geographic location (longitude) = 14.4049
+  investigation_type = metagenome
+  sample_name = RIIIW1
+  scientific_name = Salmo salar
+  sequencing method = Illumina miseq- 16S rRNA gene amplicon
+  water environmental package = water
+  lat_lon = 67.2804 14.4049
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Norway]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2017-01]
+### 33 SAMEA164781 (package Generic.1.0)
+  BioSourceType = fresh_sample
+  sample_name = source 429081-K
+  dev_stage = smolt
+  developmental stage = smolt
+  disease = normal
+  disease state = normal
+  tissue = anterior kidney
+  organism part = anterior kidney
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: pass [disease = normal]
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 34 SAMEA112750560 (package Generic.1.0)
+  ENA-CHECKLIST = ERC000052
+  ENA-FIRST-PUBLIC = 2023-04-21
+  ENA-LAST-UPDATE = 2023-04-21
+  External Id = SAMEA112750560
+  INSDC center alias = UNIVERSITY OF COPENHAGEN
+  INSDC center name = UNIVERSITY OF COPENHAGEN
+  INSDC first public = 2023-04-21T12:19:59Z
+  INSDC last update = 2023-04-21T12:19:59Z
+  INSDC status = public
+  Submitter Id = SD10_27C1a_16S
+  adapters = AGATCGGAAGAGCACACGTCTGAACTCCAGTCA;AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+  collection_date = 2022-04-04
+  common name = Atlantic salmon
+  geo_loc_name = Norway
+  geographic location (country and/or sea) = Norway
+  geographic location (latitude) = 66.079905
+  geographic location (longitude) = 12.587848
+  geographic location (region and locality) = Dønna; Nordland county
+  host_tissue_sampled = Distal gut content
+  host body site = Distal gut content
+  host_common_name = Atlantic salmon
+  host_diet = Seaweed
+  host diet treatment = SK2 SD Fermented seaweed 2.0%
+  host diet treatment concentration = 2.0
+  host disease status = Wounded:-
+  host gutted mass = 1940
+  host_length = 56
+  host = Salmo salar
+  host scientific name = Salmo salar
+  host storage container = LetSea Tank: SK2
+  host storage container pH = 7.05
+  host storage container temperature = 12.76
+  host_subject_id = SD10.27
+  host_taxid = 8030
+  host_tot_mass = 2235
+  host total mass = 2235
+  library name = BEST
+  library selection = PCR
+  nucleic acid extraction = D-rex protocol
+  project = HoloFood
+  project_name = Holofood Salmon 16S amplicon sequencing
+  reference host genome for decontamination = GCA_000000000.0
+  sample_name = SD10_27C1a_16S
+  sample storage buffer = Shield
+  sample storage container = 2ml E-matrix
+  samp_store_loc = UCPH
+  sample storage location = UCPH
+  samp_store_temp = -20
+  sample storage temperature = -20
+  samp_vol_we_dna_ext = 0.2
+  sample volume or weight for DNA extraction = 0.2
+  scientific_name = Salmo salar
+  sequencing method = Illumina MiSeq
+  trial timepoint = 209
+  lat_lon = 66.079905 12.587848
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Norway]
+  >> farm_site_id: pass [host storage container = LetSea Tank: SK2]
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: pass [host_tot_mass = 2235]
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: pass [host_diet = Seaweed]
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: pass [host storage container temperature = 12.76]
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: pass [host disease status = Wounded:-]
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2022-04-04]
+### 35 SAMN27397569 (package MIMARKS.specimen.miscellaneous.6.0)
+  strain = not applicable
+  isolate = not applicable
+  cultivar = not applicable
+  ecotype = not applicable
+  collection_date = 2018-12-19
+  env_broad_scale = not applicable
+  env_local_scale = not applicable
+  env_medium = not applicable
+  geo_loc_name = not applicable
+  isol_growth_condt = not applicable
+  lat_lon = not applicable
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2018-12-19]
+### 36 SAMN40889613 (package Model.organism.animal.1.0)
+  strain = not applicable
+  isolate = not applicable
+  breed = not applicable
+  cultivar = not applicable
+  ecotype = not applicable
+  age = not applicable
+  dev_stage = not applicable
+  collection_date = not applicable
+  geo_loc_name = not applicable
+  sex = not applicable
+  tissue = head kidney or spleen
+  biomaterial_provider = 77-ETN-23
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: pass [biomaterial_provider = 77-ETN-23]
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 37 SAMEA114531494 (package Generic.1.0)
+  ENA-CHECKLIST = ERC000011
+  ENA-FIRST-PUBLIC = 2024-01-01T01:12:55Z
+  ENA-LAST-UPDATE = 2024-01-01T01:12:55Z
+  External Id = SAMEA114531494
+  INSDC center name = CENTER FOR EVOLUTIONARY HOLOGENOMICS
+  INSDC first public = 2024-01-01T01:12:55Z
+  INSDC last update = 2024-01-01T01:12:55Z
+  INSDC status = public
+  Submitter Id = T3_mn3_tk1_HGm07
+  collection_date = 2021-06-29
+  common name = Atlantic salmon
+  geo_loc_name = Norway
+  geographic location (country and/or sea) = Norway
+  sample_name = T3_mn3_tk1_HGm07
+  scientific_name = Salmo salar
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Norway]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2021-06-29]
+### 38 SAMEA116299504 (package Generic.1.0)
+  ENA first public = 2024-10-30
+  ENA-CHECKLIST = ERC000011
+  INSDC center name = UNIVERSITY OF BERGEN
+  INSDC status = public
+  Submitter Id = JVH100
+  collection_date = 2022
+  common name = Atlantic salmon
+  geo_loc_name = Norway
+  geographic location (country and/or sea) = Norway
+  sample_name = JVH100
+  scientific_name = Salmo salar
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Norway]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2022]
+### 39 SAMN12531964 (package Model.organism.animal.1.0)
+  replicate = PR12-1
+  strain = Penobscot River (PR)
+  age = 54 months
+  sex = female
+  tissue = Fin
+  biomaterial_provider = USDA-ARS-NCWMAC
+  birth_location = Maine, USA
+  breeding_method = Aquaculture
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: pass [birth_location = Maine, USA]
+  >> strain: pass [strain = Penobscot River (PR)]
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 40 SAMEA117983887 (package Generic.1.0)
+  ENA first public = 2025-04-17
+  ENA-CHECKLIST = ERC000013
+  INSDC center name = UST
+  INSDC status = public
+  Submitter Id = 3EA
+  env_broad_scale = Seawater
+  broad-scale environmental context = Seawater
+  collection_date = 2021-05-17
+  common name = Atlantic salmon
+  env_medium = Seawater
+  environmental medium = Seawater
+  geo_loc_name = Chile
+  geographic location (country and/or sea) = Chile
+  geographic location (latitude) = -33.02276236
+  geographic location (longitude) = -71.63271809
+  local environmental context = This study was conducted under controlled conditions using 500 L seawater ponds, where Atlantic salmon (Salmo salar) were reared under controlled temperature (15 C), salinity (35%), and dissolved oxygen (7.8 mg/L) conditions at the Experimental Aquaculture Laboratory of PUCV
+  project_name = Effects of Florfenicol-Medicated Diets on Gut Microbiota in Salmo salar
+  sample_name = 3EA
+  scientific_name = Salmo salar
+  lat_lon = -33.02276236 -71.63271809
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Chile]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: pass [env_broad_scale = Seawater]
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2021-05-17]
+### 41 SAMN12206432 (package Model.organism.animal.1.0)
+  strain = not applicable
+  age = juvenile
+  sex = missing
+  tissue = gill
+  disease = infected
+  fishsampleid = 25G
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: pass [disease = infected]
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 42 SAMEA112146606 (package Generic.1.0)
+  ENA-CHECKLIST = ERC000011
+  ENA-FIRST-PUBLIC = 2022-12-13
+  ENA-LAST-UPDATE = 2022-12-13
+  External Id = SAMEA112146606
+  INSDC center alias = UNIVERSITY OF BERGEN
+  INSDC center name = UNIVERSITY OF BERGEN
+  INSDC first public = 2022-12-13T00:42:45Z
+  INSDC last update = 2022-12-13T00:42:45Z
+  INSDC status = public
+  Submitter Id = JVH_35
+  common name = Atlantic salmon
+  sample_name = JVH_35
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 43 SAMN12531993 (package Model.organism.animal.1.0)
+  replicate = SJR15-8
+  strain = St. John River (SJR)
+  age = 19 months
+  sex = not provided
+  tissue = Fin
+  biomaterial_provider = USDA-ARS-NCWMAC
+  birth_location = Maine, USA
+  breeding_method = Aquaculture
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: pass [birth_location = Maine, USA]
+  >> strain: pass [strain = St. John River (SJR)]
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 44 SAMEA104483734 (package Generic.1.0)
+  ENA first public = 2018-03-30
+  ENA last update = 2018-01-18
+  ENA-CHECKLIST = ERC000011
+  External Id = SAMEA104483734
+  INSDC center alias = NORWEGIAN UNIVERSITY OF LIFE SCIENCES
+  INSDC center name = NORWEGIAN UNIVERSITY OF LIFE SCIENCES
+  INSDC first public = 2018-03-30T17:01:42Z
+  INSDC last update = 2018-01-18T13:47:03Z
+  INSDC status = public
+  Submitter Id = 124-D9-VO-L-7
+  collection_date = 11/09/15
+  common name = Atlantic salmon
+  dev_stage = Pre-smoltification
+  geo_loc_name = Norway
+  geographic location (country and/or sea) = Norway
+  geographic location (region and locality) = Solbergstrand
+  sample_name = 124-D9-VO-L-7
+  sex = female
+  tissue = Liver
+  tissue type = Liver
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = Norway]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (unreadable-by-tool)
+### 45 SAMEA13570062 (package Generic.1.0)
+  ENA first public = 2022-03-24
+  ENA last update = 2022-03-24
+  ENA-CHECKLIST = ERC000011
+  External Id = SAMEA13570062
+  INSDC center alias = NMBU
+  INSDC center name = Norwegian University of Life Sciences
+  INSDC first public = 2022-03-24T20:53:42Z
+  INSDC last update = 2022-03-24T20:53:42Z
+  INSDC status = public
+  Submitter Id = Plate_30_E10
+  common name = Atlantic salmon
+  sample_name = Plate_30_E10
+  tissue = gill
+  tissue type = gill
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 46 SAMEA121253011 (package Generic.1.0)
+  commonName = Atlantic salmon
+  scientific name = Salmo salar
+  last_updated_by = EVA
+  species = Salmo salar
+  collection_date = 2022-12-01
+  geo_loc_name = United Kingdom
+  geographic location (country and/or sea) = United Kingdom
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: pass [geo_loc_name = United Kingdom]
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: pass [collection_date = 2022-12-01]
+### 47 SAMEA114390142 (package Generic.1.0)
+  phenotype = Liver
+  phenotype = Liver
+  ArrayExpress-PHENOTYPE = Liver
+  sex = unknown
+  sex = Unknown
+  ArrayExpress-SEX = unknown
+  ArrayExpress-SPECIES = Salmo salar
+  ENA first public = 2025-09-15
+  ENA-CHECKLIST = ERC000011
+  External Id = SAMEA114390142
+  GENDER = Unknown
+  INSDC center name = SC
+  INSDC last update = 2023-09-15T13:59:29Z
+  INSDC status = public
+  SUBJECT_ID = SALMD0011b_ds0002
+  Submitter Id = b112505e-53c7-11ee-b945-fa163eac3af7
+  collection_date = not provided
+  common name = Atlantic salmon
+  geo_loc_name = not provided
+  geographic location (country and/or sea) = not provided
+  sample_name = b112505e-53c7-11ee-b945-fa163eac3af7
+  scientific_name = Salmo salar
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 48 SAMEA2241642 (package Generic.1.0)
+  ENA-CHECKLIST = ERC000011
+  ENA-FIRST-PUBLIC = 2014-01-24
+  ENA-LAST-UPDATE = 2013-10-17
+  External Id = SAMEA2241642
+  INSDC center alias = ED
+  INSDC center name = University of Edinburgh
+  INSDC first public = 2014-01-24T17:00:50Z
+  INSDC last update = 2013-10-17T14:18:49Z
+  INSDC status = public
+  Submitter Id = YG3_Family2_Offspring4
+  anonymized_name = Year Group3 Family2 Offspring4
+  common name = Atlantic salmon
+  sample_name = YG3_Family2_Offspring4
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 49 SAMN22882588 (package Model.organism.animal.1.0)
+  isolate = 2020-1237/16
+  breed = Aquagen
+  dev_stage = 158 days
+  sex = not applicable
+  tissue = Liver
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: pass [breed = Aquagen]
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: fail (missing-from-record)
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)
+### 50 SAMEA5930108 (package Generic.1.0)
+  ENA-CHECKLIST = ERC000011
+  ENA-FIRST-PUBLIC = 2019-09-12T04:03:02Z
+  ENA-LAST-UPDATE = 2019-09-02T17:06:09Z
+  External Id = SAMEA5930108
+  INSDC center name = CIGENE, Faculty of Biosciences, The Norwegian University of Life Sciences
+  INSDC first public = 2019-09-12T04:03:02Z
+  INSDC last update = 2019-09-02T17:06:09Z
+  INSDC status = public
+  Submitter Id = E-MTAB-8276:T6_SPLL_SW3
+  broker name = ArrayExpress
+  common name = Atlantic salmon
+  dev_stage = juvenile stage
+  developmental stage = juvenile stage
+  environmental stress = salt water
+  genotype = wild type genotype
+  growth condition = short day length regimen then continuous light regimen
+  tissue = gill
+  organism part = gill
+  sample_name = E-MTAB-8276:T6_SPLL_SW3
+  scientific_name = Salmo salar
+  >> species: pass [organism = Salmo salar]
+  >> sampling_location: fail (missing-from-record)
+  >> farm_site_id: fail (missing-from-record)
+  >> stocking_date: fail (missing-from-standard)
+  >> mortality: fail (missing-from-standard)
+  >> parasite_load: fail (missing-from-record)
+  >> origin: fail (missing-from-record)
+  >> production_system: fail (missing-from-record)
+  >> batch_cohort_id: fail (missing-from-standard)
+  >> hatchery_origin: fail (missing-from-record)
+  >> strain: fail (missing-from-record)
+  >> body_size: fail (missing-from-record)
+  >> stocking_density: fail (missing-from-record)
+  >> diet_feed: fail (missing-from-record)
+  >> feeding_regime: fail (missing-from-record)
+  >> water_temperature: fail (missing-from-record)
+  >> water_salinity: fail (missing-from-record)
+  >> dissolved_oxygen: fail (missing-from-record)
+  >> water_phase: pass [environmental stress = salt water]
+  >> health_status: fail (missing-from-record)
+  >> treatments: fail (missing-from-record)
+  >> sampling_date: fail (missing-from-record)

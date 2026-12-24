@@ -1,0 +1,25 @@
+field,topic,mixs,faang,gdst,asc,iso,role
+Species,identity,2,2,2,2,2,reuse
+Sampling location,identity,2,2,2,1,2,reuse
+Origin,identity,1,1,1,0,1,extend
+Sampling date,identity,2,2,1,0,0,reuse
+Farm / site identity,farm structure,0,1,2,2,2,extend
+Stocking date,farm structure,0,0,0,1,2,new
+Production system,farm structure,1,1,1,1,0,extend
+Batch / cohort,farm structure,0,0,1,1,2,new
+Hatchery / provider,farm structure,0,1,2,1,2,extend
+Strain / genetic line,husbandry,1,2,0,0,2,reuse
+Stock genetic type,husbandry,1,1,0,1,2,extend
+Age / hatching date,husbandry,2,2,0,0,2,reuse
+Body weight / length,husbandry,2,2,0,0,2,reuse
+Stocking density,husbandry,0,2,0,0,2,reuse
+Diet / feed type,husbandry,2,2,1,1,2,reuse
+Feeding regime,husbandry,2,2,0,0,1,reuse
+Water temperature,environment,2,2,0,2,2,reuse
+Salinity,environment,2,2,0,2,1,reuse
+Dissolved oxygen,environment,2,2,0,2,1,reuse
+Water phase,environment,1,1,0,1,0,extend
+Mortality,health,0,0,0,2,1,new
+Parasite load,health,1,0,0,1,1,extend
+Health status,health,2,2,0,1,2,reuse
+Treatments,health,1,0,0,2,2,extend

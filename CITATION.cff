@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AquaFAIR scoring rubric and MCP server"
+abstract: >-
+  Scores aquaculture BioSample metadata in three layers (generic FAIR checks,
+  aquaculture fields from existing research standards, and the proposed
+  standard AquaFAIR-Finfish) and explains what is missing and why it matters for
+  reuse. Software deliverable of the Bachelor's thesis "The FAIRification of
+  Aquaculture Data" (University of Tübingen, 2026).
+type: software
+authors:
+  - family-names: Dieterle
+    given-names: Michael
+    affiliation: "University of Tübingen"
+version: "3.4.0"
+date-released: 2026-12-16
+license: MIT
+keywords:
+  - FAIR
+  - aquaculture
+  - metadata
+  - BioSample
+  - MCP
+repository-code: "https://github.com/Fewones/AquaFAIR"
+# Add once Zenodo has issued a DOI for a release:
+# doi: 10.5281/zenodo.XXXXXXX

@@ -1,0 +1,210 @@
+Sample,Attribute,Value,Accession
+5,ENA-CHECKLIST,ERC000052,SAMEA112369616
+5,ENA-FIRST-PUBLIC,2023-03-22,SAMEA112369616
+5,ENA-LAST-UPDATE,2023-03-22,SAMEA112369616
+5,External Id,SAMEA112369616,SAMEA112369616
+5,INSDC center alias,UNIVERSITY OF COPENHAGEN,SAMEA112369616
+5,INSDC center name,UNIVERSITY OF COPENHAGEN,SAMEA112369616
+5,INSDC first public,2023-03-22T12:24:21Z,SAMEA112369616
+5,INSDC last update,2023-03-22T12:24:21Z,SAMEA112369616
+5,INSDC status,public,SAMEA112369616
+5,Submitter Id,SA06_29B1a_hostT,SAMEA112369616
+5,adapters,AGATCGGAAGAGCACACGTCTGAACTCCAGTCA;AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT,SAMEA112369616
+5,collection_date,2019-08-12,SAMEA112369616
+5,common name,Atlantic salmon,SAMEA112369616
+5,geo_loc_name,Norway,SAMEA112369616
+5,geographic location (country and/or sea),Norway,SAMEA112369616
+5,geographic location (latitude),66.079905,SAMEA112369616
+5,geographic location (longitude),12.587848,SAMEA112369616
+5,geographic location (region and locality),Dønna; Nordland county,SAMEA112369616
+5,host_tissue_sampled,Distal gut tissue,SAMEA112369616
+5,host body site,Distal gut tissue,SAMEA112369616
+5,host_common_name,Atlantic salmon,SAMEA112369616
+5,host_diet,Fermented algae meal (added in in oil coating),SAMEA112369616
+5,host diet treatment,Tiger SA Seaweed 0%,SAMEA112369616
+5,host diet treatment concentration,0,SAMEA112369616
+5,host disease status,Wounded:-,SAMEA112369616
+5,host gutted mass,550.00,SAMEA112369616
+5,host_length,37.00,SAMEA112369616
+5,host,Salmo salar,SAMEA112369616
+5,host scientific name,Salmo salar,SAMEA112369616
+5,host storage container,LetSea Tank: Tiger,SAMEA112369616
+5,host storage container pH,7.05,SAMEA112369616
+5,host storage container temperature,12.76,SAMEA112369616
+5,host_subject_id,SA06.29,SAMEA112369616
+5,host_taxid,8030,SAMEA112369616
+5,host_tot_mass,630.60,SAMEA112369616
+5,host total mass,630.60,SAMEA112369616
+5,library name,Illumina Ribo-Zero Plus rRNA Depletion Kit + NEB Next Ultra RNA Library Prep Kit,SAMEA112369616
+5,library selection,rRNA depletion + strand specific library,SAMEA112369616
+5,nucleic acid extraction,D-rex protocol,SAMEA112369616
+5,project_name,HoloFood Salmon - Host Transcriptome,SAMEA112369616
+5,reference host genome for decontamination,GCA_000000000.0,SAMEA112369616
+5,sample_name,SA06_29B1a_hostT,SAMEA112369616
+5,sample storage buffer,RNAlater,SAMEA112369616
+5,sample storage container,2ml,SAMEA112369616
+5,samp_store_loc,UCPH,SAMEA112369616
+5,sample storage location,UCPH,SAMEA112369616
+5,samp_store_temp,-20,SAMEA112369616
+5,sample storage temperature,-20,SAMEA112369616
+5,samp_vol_we_dna_ext,0.2,SAMEA112369616
+5,sample volume or weight for DNA extraction,0.2,SAMEA112369616
+5,scientific_name,Salmo salar,SAMEA112369616
+5,sequencing method,Illumina Novaseq 6000,SAMEA112369616
+5,trial timepoint,60,SAMEA112369616
+5,lat_lon,66.079905 12.587848,SAMEA112369616
+11,ENA first public,2026-05-15,SAMEA122193652
+11,ENA-CHECKLIST,ERC000011:1.3,SAMEA122193652
+11,INSDC center name,GRDI GenARCC,SAMEA122193652
+11,INSDC status,public,SAMEA122193652
+11,Submitter Id,019d6e5d-aaf7-7250-9450-6646b8e765c3,SAMEA122193652
+11,collection_date,2019,SAMEA122193652
+11,common name,Atlantic salmon,SAMEA122193652
+11,geo_loc_name,Canada,SAMEA122193652
+11,geographic location (country and/or sea),Canada,SAMEA122193652
+11,sample_name,019d6e5d-aaf7-7250-9450-6646b8e765c3,SAMEA122193652
+11,scientific_name,Salmo salar,SAMEA122193652
+14,BioSourceType,fresh_sample,SAMEA4118737
+14,sample_name,source 344,SAMEA4118737
+14,dev_stage,adult,SAMEA4118737
+14,developmental stage,adult,SAMEA4118737
+14,tissue,gill,SAMEA4118737
+14,organism part,gill,SAMEA4118737
+29,ENA first public,2022-03-24,SAMEA13570173
+29,ENA last update,2022-03-24,SAMEA13570173
+29,ENA-CHECKLIST,ERC000011,SAMEA13570173
+29,External Id,SAMEA13570173,SAMEA13570173
+29,INSDC center alias,NMBU,SAMEA13570173
+29,INSDC center name,Norwegian University of Life Sciences,SAMEA13570173
+29,INSDC first public,2022-03-24T08:29:17Z,SAMEA13570173
+29,INSDC last update,2022-03-24T08:29:17Z,SAMEA13570173
+29,INSDC status,public,SAMEA13570173
+29,Submitter Id,Plate_25_G4,SAMEA13570173
+29,common name,Atlantic salmon,SAMEA13570173
+29,sample_name,Plate_25_G4,SAMEA13570173
+29,tissue,gill,SAMEA13570173
+29,tissue type,gill,SAMEA13570173
+31,strain,not applicable,SAMN13631173
+31,isolate,not applicable,SAMN13631173
+31,breed,not applicable,SAMN13631173
+31,dev_stage,24 hpi,SAMN13631173
+31,sex,not applicable,SAMN13631173
+31,tissue,kidney cells,SAMN13631173
+31,cell_line,ASK,SAMN13631173
+31,treatment,ISAV,SAMN13631173
+31,replicate,biological replicate 3,SAMN13631173
+32,ENA-CHECKLIST,ERC000024,SAMEA4800087
+32,ENA-FIRST-PUBLIC,2019-01-09T17:03:32Z,SAMEA4800087
+32,ENA-LAST-UPDATE,2018-07-21T10:27:15Z,SAMEA4800087
+32,External Id,SAMEA4800087,SAMEA4800087
+32,INSDC center name,Nord University,SAMEA4800087
+32,INSDC first public,2019-01-09T17:03:32Z,SAMEA4800087
+32,INSDC last update,2018-07-21T10:27:15Z,SAMEA4800087
+32,INSDC status,public,SAMEA4800087
+32,Submitter Id,RIIIW1,SAMEA4800087
+32,collection_date,2017-01,SAMEA4800087
+32,common name,Atlantic salmon,SAMEA4800087
+32,geo_loc_name,Norway,SAMEA4800087
+32,geographic location (country and/or sea),Norway,SAMEA4800087
+32,geographic location (depth),3,SAMEA4800087
+32,geographic location (latitude),67.2804,SAMEA4800087
+32,geographic location (longitude),14.4049,SAMEA4800087
+32,investigation_type,metagenome,SAMEA4800087
+32,sample_name,RIIIW1,SAMEA4800087
+32,scientific_name,Salmo salar,SAMEA4800087
+32,sequencing method,Illumina miseq- 16S rRNA gene amplicon,SAMEA4800087
+32,water environmental package,water,SAMEA4800087
+32,lat_lon,67.2804 14.4049,SAMEA4800087
+34,ENA-CHECKLIST,ERC000052,SAMEA112750560
+34,ENA-FIRST-PUBLIC,2023-04-21,SAMEA112750560
+34,ENA-LAST-UPDATE,2023-04-21,SAMEA112750560
+34,External Id,SAMEA112750560,SAMEA112750560
+34,INSDC center alias,UNIVERSITY OF COPENHAGEN,SAMEA112750560
+34,INSDC center name,UNIVERSITY OF COPENHAGEN,SAMEA112750560
+34,INSDC first public,2023-04-21T12:19:59Z,SAMEA112750560
+34,INSDC last update,2023-04-21T12:19:59Z,SAMEA112750560
+34,INSDC status,public,SAMEA112750560
+34,Submitter Id,SD10_27C1a_16S,SAMEA112750560
+34,adapters,AGATCGGAAGAGCACACGTCTGAACTCCAGTCA;AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT,SAMEA112750560
+34,collection_date,2022-04-04,SAMEA112750560
+34,common name,Atlantic salmon,SAMEA112750560
+34,geo_loc_name,Norway,SAMEA112750560
+34,geographic location (country and/or sea),Norway,SAMEA112750560
+34,geographic location (latitude),66.079905,SAMEA112750560
+34,geographic location (longitude),12.587848,SAMEA112750560
+34,geographic location (region and locality),Dønna; Nordland county,SAMEA112750560
+34,host_tissue_sampled,Distal gut content,SAMEA112750560
+34,host body site,Distal gut content,SAMEA112750560
+34,host_common_name,Atlantic salmon,SAMEA112750560
+34,host_diet,Seaweed,SAMEA112750560
+34,host diet treatment,SK2 SD Fermented seaweed 2.0%,SAMEA112750560
+34,host diet treatment concentration,2.0,SAMEA112750560
+34,host disease status,Wounded:-,SAMEA112750560
+34,host gutted mass,1940,SAMEA112750560
+34,host_length,56,SAMEA112750560
+34,host,Salmo salar,SAMEA112750560
+34,host scientific name,Salmo salar,SAMEA112750560
+34,host storage container,LetSea Tank: SK2,SAMEA112750560
+34,host storage container pH,7.05,SAMEA112750560
+34,host storage container temperature,12.76,SAMEA112750560
+34,host_subject_id,SD10.27,SAMEA112750560
+34,host_taxid,8030,SAMEA112750560
+34,host_tot_mass,2235,SAMEA112750560
+34,host total mass,2235,SAMEA112750560
+34,library name,BEST,SAMEA112750560
+34,library selection,PCR,SAMEA112750560
+34,nucleic acid extraction,D-rex protocol,SAMEA112750560
+34,project,HoloFood,SAMEA112750560
+34,project_name,Holofood Salmon 16S amplicon sequencing,SAMEA112750560
+34,reference host genome for decontamination,GCA_000000000.0,SAMEA112750560
+34,sample_name,SD10_27C1a_16S,SAMEA112750560
+34,sample storage buffer,Shield,SAMEA112750560
+34,sample storage container,2ml E-matrix,SAMEA112750560
+34,samp_store_loc,UCPH,SAMEA112750560
+34,sample storage location,UCPH,SAMEA112750560
+34,samp_store_temp,-20,SAMEA112750560
+34,sample storage temperature,-20,SAMEA112750560
+34,samp_vol_we_dna_ext,0.2,SAMEA112750560
+34,sample volume or weight for DNA extraction,0.2,SAMEA112750560
+34,scientific_name,Salmo salar,SAMEA112750560
+34,sequencing method,Illumina MiSeq,SAMEA112750560
+34,trial timepoint,209,SAMEA112750560
+34,lat_lon,66.079905 12.587848,SAMEA112750560
+36,strain,not applicable,SAMN40889613
+36,isolate,not applicable,SAMN40889613
+36,breed,not applicable,SAMN40889613
+36,cultivar,not applicable,SAMN40889613
+36,ecotype,not applicable,SAMN40889613
+36,age,not applicable,SAMN40889613
+36,dev_stage,not applicable,SAMN40889613
+36,collection_date,not applicable,SAMN40889613
+36,geo_loc_name,not applicable,SAMN40889613
+36,sex,not applicable,SAMN40889613
+36,tissue,head kidney or spleen,SAMN40889613
+36,biomaterial_provider,77-ETN-23,SAMN40889613
+40,ENA first public,2025-04-17,SAMEA117983887
+40,ENA-CHECKLIST,ERC000013,SAMEA117983887
+40,INSDC center name,UST,SAMEA117983887
+40,INSDC status,public,SAMEA117983887
+40,Submitter Id,3EA,SAMEA117983887
+40,env_broad_scale,Seawater,SAMEA117983887
+40,broad-scale environmental context,Seawater,SAMEA117983887
+40,collection_date,2021-05-17,SAMEA117983887
+40,common name,Atlantic salmon,SAMEA117983887
+40,env_medium,Seawater,SAMEA117983887
+40,environmental medium,Seawater,SAMEA117983887
+40,geo_loc_name,Chile,SAMEA117983887
+40,geographic location (country and/or sea),Chile,SAMEA117983887
+40,geographic location (latitude),-33.02276236,SAMEA117983887
+40,geographic location (longitude),-71.63271809,SAMEA117983887
+40,local environmental context,"This study was conducted under controlled conditions using 500 L seawater ponds, where Atlantic salmon (Salmo salar) were reared under controlled temperature (15 C), salinity (35%), and dissolved oxygen (7.8 mg/L) conditions at the Experimental Aquaculture Laboratory of PUCV",SAMEA117983887
+40,project_name,Effects of Florfenicol-Medicated Diets on Gut Microbiota in Salmo salar,SAMEA117983887
+40,sample_name,3EA,SAMEA117983887
+40,scientific_name,Salmo salar,SAMEA117983887
+40,lat_lon,-33.02276236 -71.63271809,SAMEA117983887
+41,strain,not applicable,SAMN12206432
+41,age,juvenile,SAMN12206432
+41,sex,missing,SAMN12206432
+41,tissue,gill,SAMN12206432
+41,disease,infected,SAMN12206432
+41,fishsampleid,25G,SAMN12206432

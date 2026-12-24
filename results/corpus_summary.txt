@@ -1,0 +1,70 @@
+Rubric v3.4.0 (tier weights): 28410 records from 57 file(s)
+
+== REPOSITORY  mean 100%, median 100%  (missing-from-record x2) ==
+  maturity levels: L0 2, L3 28408
+  topics (mean): findable 100%, reusable 100%
+  FsF-F1-02MD          pass  28410 / 28410   100.0%
+  FsF-F2-01M-2         pass  28408 / 28410   100.0%
+  FsF-F4-01M           pass      0 / 0          n/a  needs_tool 28410
+  FsF-A1.1-01MD        pass      0 / 0          n/a  needs_tool 28410
+  FsF-R1.2-01M-1       pass  28410 / 28410   100.0%
+
+== GENERIC  mean 15%, median 15%  (missing-from-standard x41296, missing-from-record x73398) ==
+  maturity levels: L0 28410
+  topics (mean): findable 0%, interoperable 46%, reusable 2%
+  FsF-F2-01M-3         pass      0 / 28410     0.0%
+  FsF-I2-01M           pass      1 / 28410     0.0%
+  FsF-I3-01M           pass  26160 / 28410    92.1%
+  FsF-R1.1-01M         pass      0 / 28410     0.0%
+  FsF-R1.3-01M         pass   1195 / 28410     4.2%
+
+== SPECIFIC  mean 21%, median 20%  (missing-from-record x401068, unreadable-by-tool x675) ==
+  maturity levels: L0 17085, L1 11325
+  topics (mean): identity 33%, organism 31%, environment 2%, husbandry 5%
+  geo_loc_name         pass  12711 / 28410    44.7%
+  collection_date      pass  12027 / 28410    42.3%
+  sex                  pass   5919 / 28410    20.8%
+  age                  pass   2894 / 28410    10.2%
+  life_stage           pass  11155 / 28410    39.3%
+  tissue               pass  21710 / 28410    76.4%
+  temperature          pass   1274 / 28410     4.5%
+  salinity             pass     84 / 28410     0.3%
+  body_weight          pass   1593 / 28410     5.6%
+  feeding              pass    142 / 28410     0.5%
+  collection_method    pass    146 / 28410     0.5%
+  diet                 pass   3080 / 28410    10.8%
+  body_length          pass   1392 / 28410     4.9%
+  sample_amount        pass     84 / 28410     0.3%
+  health               pass   3287 / 28410    11.6%
+  lineage              pass   3637 / 28410    12.8%
+  parentage            pass     92 / 28410     0.3%
+
+== AQUAFAIR  mean 15%, median 14%  (missing-from-record x510703, missing-from-standard x83690, unreadable-by-tool x881) ==
+  maturity levels: L0 28410
+  topics (mean): identity 48%, farm_structure 2%, health 6%, husbandry 6%, environment 3%
+  species              pass  28410 / 28410   100.0%
+  sampling_location    pass  12721 / 28410    44.8%
+  farm_site_id         pass   1364 / 27905     4.9%  n/a 505
+  stocking_date        pass      0 / 27905     0.0%  n/a 505
+  mortality            pass      0 / 27905     0.0%  n/a 505
+  parasite_load        pass      0 / 27821     0.0%  n/a 589
+  origin               pass   1401 / 28410     4.9%
+  production_system    pass     84 / 27905     0.3%  n/a 505
+  batch_cohort_id      pass     25 / 27905     0.1%  n/a 505
+  hatchery_origin      pass   1817 / 27753     6.6%  n/a 657
+  strain               pass   3637 / 28410    12.8%
+  genetic_type         pass    230 / 27905     0.8%  n/a 505
+  age_hatch_date       pass   2906 / 28410    10.2%
+  body_size            pass   1593 / 28410     5.6%
+  stocking_density     pass     84 / 27905     0.3%  n/a 505
+  diet_feed            pass   3024 / 27905    10.8%  n/a 505
+  feeding_regime       pass    142 / 27905     0.5%  n/a 505
+  water_temperature    pass   1396 / 28410     4.9%
+  water_salinity       pass     84 / 28410     0.3%
+  dissolved_oxygen     pass     84 / 27905     0.3%  n/a 505
+  water_phase          pass   2283 / 28410     8.0%
+  health_status        pass   3287 / 28410    11.6%
+  treatments           pass   3166 / 27905    11.3%  n/a 505
+  sampling_date        pass  12027 / 28410    42.3%
+
+Per-record results written to results/corpus_scores.csv

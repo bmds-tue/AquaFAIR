@@ -1,0 +1,20 @@
+<BioSampleSet>
+<BioSample accession="SAMN00000002" publication_date="2022-06-01" last_update="2022-06-01">
+  <Description><Title>synthetic example</Title>
+    <Organism taxonomy_id="8030" taxonomy_name="Salmo salar"/></Description>
+  <Owner><Name>Example University</Name></Owner>
+  <Models><Model>Model organism or animal sample</Model></Models>
+  <Package>Model.organism.animal.1.0</Package>
+  <Attributes>
+    <Attribute attribute_name="isolate" harmonized_name="isolate">fish_12</Attribute>
+    <Attribute attribute_name="tissue" harmonized_name="tissue">liver</Attribute>
+    <Attribute attribute_name="Sex" harmonized_name="sex">female</Attribute>
+    <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name">missing</Attribute>
+    <Attribute attribute_name="collection_date" harmonized_name="collection_date">June 2021</Attribute>
+    <Attribute attribute_name="dev_stage" harmonized_name="dev_stage">smolt</Attribute>
+    <Attribute attribute_name="rearing system">RAS</Attribute>
+    <Attribute attribute_name="mortality">4</Attribute>
+  </Attributes>
+  <Links><Link type="entrez" target="bioproject" label="PRJNA000000">000000</Link></Links>
+</BioSample>
+</BioSampleSet>
